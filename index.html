@@ -270,13 +270,13 @@
     <div class="wrap">
       <div class="sec-head">
         <h2 id="gen-h">Genesis — the sample book</h2>
-        <p>Genesis is where Bible Breakdown begins. Its fifty chapters are mapped into fifteen sections, from Creation to Jacob’s family settling in Egypt. Sections 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10 are written in full below; the remaining five are mapped and will be written one at a time.</p>
+        <p>Genesis is where Bible Breakdown begins. Its fifty chapters are mapped into fifteen sections, from Creation to Jacob’s family settling in Egypt. Sections 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, and 11 are written in full below; the remaining four are mapped and will be written one at a time.</p>
       </div>
       <div class="progress-row">
-        <div class="progress-track" role="progressbar" aria-valuenow="10" aria-valuemin="0" aria-valuemax="15" aria-label="Genesis sections written: 10 of 15">
-          <div class="progress-fill" style="width:66.7%"></div>
+        <div class="progress-track" role="progressbar" aria-valuenow="13" aria-valuemin="0" aria-valuemax="15" aria-label="Genesis sections written: 13 of 15">
+          <div class="progress-fill" style="width:86.7%"></div>
         </div>
-        <span class="progress-label"><strong>10 of 15</strong> sections written · 5 mapped</span>
+        <span class="progress-label"><strong>13 of 15</strong> sections written · 2 mapped</span>
       </div>
       <div class="reader">
         <nav class="toc" aria-label="Genesis sections">
@@ -315,7 +315,7 @@
   <div class="wrap">
     <p class="footer-back"><a class="back-btn" href="https://christianarmory.org" aria-label="Back to Christian Armory — main site"><span class="arr" aria-hidden="true">←</span> Back to Christian Armory</a></p>
     <p><strong>Bible Breakdown</strong> is a companion project to the <a href="https://christianarmory.org">Christian Armory</a>. All Scripture quotations are from the Catholic Public Domain Version (CPDV).</p>
-    <p class="fine">Genesis is the sample book: Sections 1–10 are complete, Sections 11–15 are mapped by title and chapter range and will be written one at a time. The remaining 72 books follow the same pattern once Genesis is underway.</p>
+    <p class="fine">Genesis is the sample book: Sections 1–11 are complete, Sections 12–15 are mapped by title and chapter range and will be written one at a time. The remaining 72 books follow the same pattern once Genesis is underway.</p>
   </div>
 </footer>
 
@@ -334,9 +334,9 @@
     { n:8, title:"Sodom, Gomorrah, and the Promised Son", range:"Genesis 18–22", ready:true },
     { n:9, title:"Isaac and Rebekah", range:"Genesis 23–26", ready:true },
     { n:10, title:"Jacob and the Stolen Blessing", range:"Genesis 27–28", ready:true },
-    { n:11, title:"Jacob in Haran", range:"Genesis 29–31" },
-    { n:12, title:"Jacob Comes Home", range:"Genesis 32–36" },
-    { n:13, title:"Joseph Sold into Egypt", range:"Genesis 37–40" },
+    { n:11, title:"Jacob in Haran", range:"Genesis 29–31", ready:true },
+    { n:12, title:"Jacob Comes Home", range:"Genesis 32–36", ready:true },
+    { n:13, title:"Joseph Sold into Egypt", range:"Genesis 37–40", ready:true },
     { n:14, title:"Joseph in Pharaoh’s Court", range:"Genesis 41–45" },
     { n:15, title:"Jacob’s Family in Egypt", range:"Genesis 46–50" }
   ];
@@ -599,7 +599,79 @@
     reflect: "Jacob received the blessing through deceit — and then had to run for his life. Where in your own life has a shortcut cost more than it was worth?"
   };
 
-  var SECTIONS = { 1: SECTION_1, 2: SECTION_2, 3: SECTION_3, 4: SECTION_4, 5: SECTION_5, 6: SECTION_6, 7: SECTION_7, 8: SECTION_8, 9: SECTION_9, 10: SECTION_10 };
+  var SECTION_11 = {
+    happens: [
+      "Jacob flees to Haran and meets Rachel at the well — the same kind of meeting where Abraham’s servant once found Rebekah for Isaac. He falls in love at once and agrees to work seven years for her hand. But Laban, Rachel’s father, tricks him: after the wedding feast, the bride under the veil is Leah, the older sister, not Rachel. Jacob must work another seven years for Rachel — fourteen years in all.",
+      "The rivalry between the two sisters plays out in their children. Leah, unloved but fruitful, bears son after son — Reuben, Simeon, Levi, and Judah — each name a cry for her husband’s love, until with Judah she simply praises God. Rachel, loved but barren, gives her maid Bilhah to Jacob, then Leah’s maid Zilpah, and the household grows into the twelve sons who will become the twelve tribes of Israel. At last God remembers Rachel, and she bears Joseph.",
+      "Twenty years pass. Laban keeps changing Jacob’s wages, but God prospers Jacob’s flocks anyway. Then God tells Jacob to go home. Jacob slips away with his wives, children, and flocks while Laban is away shearing sheep. Laban chases him down in the hills of Gilead, furious — but God warns Laban in a dream not to harm Jacob. The two men make a covenant at a heap of stones: neither will cross it to harm the other. They call the place Mizpah, and part in peace. Jacob heads home to face Esau."
+    ],
+    verses: [
+      ["Genesis 29:20", "Therefore, Jacob served for seven years for Rachel. And these seemed like only a few days, because of the greatness of love."],
+      ["Genesis 29:31", "But the Lord, seeing that he despised Leah, opened her womb, but her sister remained barren."],
+      ["Genesis 29:35", "A fourth time she conceived and bore a son, and she said, ‘Only now will I confess to the Lord.’ And for this reason, she called him Judah. And she ceased from child-bearing."],
+      ["Genesis 30:22", "The Lord, likewise remembering Rachel, heeded her and opened her womb."],
+      ["Genesis 30:23", "And she conceived and bore a son, saying, ‘God has taken away my reproach.’"],
+      ["Genesis 31:3", "Most importantly, the Lord was saying to him, ‘Return to the land of your fathers and to your generation, and I will be with you.’"],
+      ["Genesis 31:42", "If the God of my father Abraham and the fear of Isaac had not been close to me, perhaps by now you would have sent me away naked. But God looked kindly on my affliction and the labor of my hands, and he rebuked you yesterday."],
+      ["Genesis 31:49", "May the Lord consider and judge between us, when we will have withdrawn from one another."]
+    ],
+    themes: [
+      "Love that works and waits: seven years felt like only a few days to Jacob.",
+      "God sees the unloved: Leah, despised by her husband, is the one God blesses with sons — and Judah, her fourth, becomes the line of the Messiah.",
+      "The twelve tribes begin here, in a messy household of rivalry and grace.",
+      "God provides and protects: Laban changes the wages again and again, yet Jacob prospers; God warns Laban in a dream.",
+      "Covenant and parting in peace: at Mizpah, even a hard parting can be sealed with a promise before God."
+    ],
+    reflect: "Laban kept changing the terms, yet Jacob prospered because God was with him. Where in your life do you need to trust God’s provision more than fair treatment from others?"
+  };
+
+  var SECTION_12 = {
+    happens: [
+      "After twenty years in Haran, Jacob finally heads home — a wealthy man with wives, children, flocks, and servants. But home means facing Esau, the brother he cheated, who is coming to meet him with four hundred men. Jacob is terrified. He divides his household, sends generous gifts ahead to soften his brother, and spends the night alone in prayer. Then, at the river Jabbok, a stranger wrestles with him until dawn. Jacob refuses to let go until he is blessed — and the stranger gives him a new name: Israel, “he who struggles with God.” Jacob limps away from the encounter, marked for life, but blessed. When Esau arrives, there is no revenge. Esau runs to his brother, embraces him, and they weep together. Jacob settles for a time near Shechem, but the peace does not last: his daughter Dinah is violated, and her brothers take a terrible revenge on the whole town — a violence Jacob condemns. God then calls Jacob back to Bethel, where he first met God as a young runaway. Jacob buries the household’s foreign gods, builds an altar, and God renews the promise: his name is Israel, and kings will come from him. On the journey Rachel dies giving birth to Benjamin, Jacob’s youngest son. Then Isaac dies, and Jacob and Esau bury their father together. The section closes with the generations of Esau — the family that stayed outside the promise, now a nation of its own."
+    ],
+    verses: [
+      ["Genesis 32:10", "I am less than any of your compassions and your truth, which you have fulfilled to your servant. With my staff I crossed over this Jordan. And now I go back with two companies."],
+      ["Genesis 32:26", "And he said to him, ‘Release me, for now the dawn ascends.’ He responded, ‘I will not release you, unless you bless me.’"],
+      ["Genesis 32:28", "But he said, ‘Your name will not be called Jacob, but Israel; for if you have been strong against God, how much more will you prevail against men?’"],
+      ["Genesis 32:30", "And Jacob called the name of the place Peniel, saying, ‘I have seen God face to face, and my soul has been saved.’"],
+      ["Genesis 33:4", "And so Esau ran to meet his brother, and he embraced him. And drawing him by his neck and kissing him, he wept."],
+      ["Genesis 35:1", "About this time, God said to Jacob, ‘Arise and go up to Bethel, and live there, and make an altar to God, who appeared to you when you fled from your brother Esau.’"],
+      ["Genesis 35:11", "I am Almighty God: increase and multiply. Tribes and peoples of nations will be from you, and kings will go forth from your loins."]
+    ],
+    themes: [
+      "Prayer before the fearful meeting: Jacob brings his fear to God honestly before he faces his brother.",
+      "Blessing comes through struggle: Jacob wrestles all night and will not let go — God meets persistence, not perfection.",
+      "A new name, a new man: Jacob the deceiver becomes Israel, the one who struggles with God — and his limp is the mark of it.",
+      "Reconciliation is possible: the brother Jacob expected to kill him runs to embrace him instead.",
+      "Revenge has a cost: the brothers’ vengeance at Shechem brings shame and danger, not justice.",
+      "Return to Bethel: God calls Jacob back to where it all began, and the promise is renewed for a new generation."
+    ],
+    reflect: "Jacob wrestled all night and would not let go until he was blessed. What are you holding on to in prayer — and what would it take to keep holding on?"
+  };
+
+  var SECTION_13 = {
+    happens: [
+      "Jacob’s favourite son is Joseph, Rachel’s firstborn, born to him in his old age — and Jacob makes no secret of it, giving Joseph a beautiful tunic woven of many colours. Joseph dreams that his brothers’ sheaves of grain bow down to his, and that the sun, moon, and eleven stars bow down to him. His brothers hate him for it, and for the favouritism. One day, when Joseph comes to check on them in the fields near Dothan, they throw him into an empty cistern and sell him to passing traders for twenty pieces of silver. He is carried off to Egypt and sold to Potiphar, an officer of Pharaoh. To cover the crime, the brothers dip Joseph’s tunic in goat’s blood and show it to their father, who believes his son has been torn apart by a wild beast. Meanwhile the story pauses to follow Judah and his daughter-in-law Tamar — a messy family story that still matters, because it is through Judah’s line that the Messiah will come. In Egypt, everything Joseph touches prospers, because the Lord is with him, and Potiphar puts him in charge of his whole household. But Potiphar’s wife tries to seduce him, and when Joseph refuses and flees, leaving his cloak in her hands, she accuses him of assault. Joseph lands in Pharaoh’s prison. Even there, the Lord is with him: the jailer trusts him with the running of the prison. When Pharaoh’s cupbearer and baker are thrown in, each troubled by a dream, Joseph tells them that interpretation belongs to God — and he interprets both dreams truly. The cupbearer is restored to his post, just as Joseph said, but he forgets all about Joseph, and Joseph waits in prison two more years."
+    ],
+    verses: [
+      ["Genesis 37:3", "Now Israel loved Joseph above all his sons, because he had conceived him in his old age. And he made him a tunic, woven of many colors."],
+      ["Genesis 37:5", "Then it also happened that he recounted the vision of a dream to his brothers, for which reason a greater hatred began to be nurtured."],
+      ["Genesis 37:28", "And when the Midianite merchants were passing by, they drew him from the cistern, and they sold him to the Ishmaelites for twenty pieces of silver. And these led him into Egypt."],
+      ["Genesis 39:2", "And the Lord was with him, and he was a man who prospered in everything that he did. And he lived in the house of his lord,"],
+      ["Genesis 39:9", "Neither is there anything which is not in my power, or that he has not delivered to me, except you, for you are his wife. How then can I do this evil act and sin against my God?\""],
+      ["Genesis 40:8", "They responded, \"We have seen a dream, and there is no one to interpret it for us.\" And Joseph said to them, \"Doesn’t interpretation belong to God? Recount for me what you have seen.\""]
+    ],
+    themes: [
+      "God’s presence does not always mean rescue from hardship — the Lord is with Joseph in the pit, in the slave market, in Potiphar’s house, and in prison.",
+      "Favouritism wounds a family: Jacob’s open preference for Joseph feeds the brothers’ hatred, and the hatred feeds the betrayal.",
+      "Integrity when no one is watching: Joseph refuses Potiphar’s wife not because he fears getting caught, but because it would be a sin against God.",
+      "Dreams run through the whole story — Joseph’s dreams, the prisoners’ dreams — and interpretation belongs to God, not to human cleverness.",
+      "Waiting and being forgotten: Joseph does the right thing and is still left in prison, forgotten by the man he helped. Faithfulness is not always rewarded right away."
+    ],
+    reflect: "Joseph stays faithful when no one is watching, and when doing the right thing only seems to make his life worse. What does faithfulness look like for you in a season when God seems silent and no reward is in sight?"
+  };
+
+  var SECTIONS = { 1: SECTION_1, 2: SECTION_2, 3: SECTION_3, 4: SECTION_4, 5: SECTION_5, 6: SECTION_6, 7: SECTION_7, 8: SECTION_8, 9: SECTION_9, 10: SECTION_10, 11: SECTION_11, 12: SECTION_12, 13: SECTION_13 };
 
   var tocList = document.getElementById("toc-list");
   var panel = document.getElementById("panel");
