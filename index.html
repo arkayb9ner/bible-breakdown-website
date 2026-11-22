@@ -138,6 +138,7 @@
   .panel .chap{color:var(--muted); font-style:italic; font-family:"Lora",serif; margin:0 0 20px}
   .panel h4{font-family:"Lora",serif; font-size:1.12rem; margin:26px 0 8px; color:var(--accent)}
   .panel h4:first-of-type{margin-top:6px}
+  .panel h4.what-happens{scroll-margin-top:24px}
   .panel p.body{margin:0 0 12px; color:var(--ink-2)}
   .verses{list-style:none; margin:0; padding:0}
   .verses li{border-left:3px solid var(--gold); padding:8px 0 8px 16px; margin:0 0 10px}
@@ -270,7 +271,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2 id="gen-h">Genesis — the sample book</h2>
-        <p>Genesis is where Bible Breakdown begins. Its fifty chapters are mapped into fifteen sections, from Creation to Jacob’s family settling in Egypt. Sections 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, and 11 are written in full below; the remaining four are mapped and will be written one at a time.</p>
+        <p>Genesis is where Bible Breakdown begins. Its fifty chapters are mapped into fifteen sections, from Creation to Jacob’s family settling in Egypt. Sections 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, and 13 are written in full below; the remaining two are mapped and will be written one at a time.</p>
       </div>
       <div class="progress-row">
         <div class="progress-track" role="progressbar" aria-valuenow="13" aria-valuemin="0" aria-valuemax="15" aria-label="Genesis sections written: 13 of 15">
@@ -315,7 +316,7 @@
   <div class="wrap">
     <p class="footer-back"><a class="back-btn" href="https://christianarmory.org" aria-label="Back to Christian Armory — main site"><span class="arr" aria-hidden="true">←</span> Back to Christian Armory</a></p>
     <p><strong>Bible Breakdown</strong> is a companion project to the <a href="https://christianarmory.org">Christian Armory</a>. All Scripture quotations are from the Catholic Public Domain Version (CPDV).</p>
-    <p class="fine">Genesis is the sample book: Sections 1–11 are complete, Sections 12–15 are mapped by title and chapter range and will be written one at a time. The remaining 72 books follow the same pattern once Genesis is underway.</p>
+    <p class="fine">Genesis is the sample book: Sections 1–13 are complete, Sections 14–15 are mapped by title and chapter range and will be written one at a time. The remaining 72 books follow the same pattern once Genesis is underway.</p>
   </div>
 </footer>
 
@@ -688,7 +689,7 @@
     b.innerHTML = '<span class="n">' + s.n + '</span>' +
       '<span class="t">' + esc(s.title) + '<span class="r">' + esc(s.range) + '</span></span>' +
       '<span class="dot ' + (s.ready ? "dot-ready" : "dot-soon") + '">' + (s.ready ? "Read" : "Soon") + '</span>';
-    b.addEventListener("click", function(){ showSection(s.n); });
+    b.addEventListener("click", function(){ showSection(s.n, true); });
     li.appendChild(b);
     tocList.appendChild(li);
   });
@@ -702,11 +703,20 @@
   function wireNav(n){
     var prev = document.getElementById("prev-btn");
     var next = document.getElementById("next-btn");
-    if (prev) prev.addEventListener("click", function(){ showSection(n-1); });
-    if (next) next.addEventListener("click", function(){ showSection(n+1); });
+    if (prev) prev.addEventListener("click", function(){ showSection(n-1, true); });
+    if (next) next.addEventListener("click", function(){ showSection(n+1, true); });
   }
 
-  function showSection(n){
+  function scrollToSummary(){
+    var target = panel.querySelector("[data-what-happens]") || panel;
+    if (!target) return;
+    var offset = 24;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var y = target.getBoundingClientRect().top + window.pageYOffset - offset;
+    window.scrollTo({ top: Math.max(0, y), behavior: reduce ? "auto" : "smooth" });
+  }
+
+  function showSection(n, scrollToSummaryAfter){
     current = n;
     var s = GENESIS[n-1];
     var buttons = tocList.querySelectorAll("button");
@@ -719,7 +729,7 @@
     html += '<p class="chap">' + esc(s.range) + ' · Catholic Public Domain Version</p>';
     if (s.ready){
       var content = SECTIONS[n];
-      html += '<h4>What happens</h4>';
+      html += '<h4 class="what-happens" data-what-happens>What happens</h4>';
       content.happens.forEach(function(p){ html += '<p class="body">' + esc(p) + '</p>'; });
       html += '<h4>Key verses</h4><ul class="verses">';
       content.verses.forEach(function(v){
@@ -737,6 +747,9 @@
     html += navHTML(n);
     panel.innerHTML = html;
     wireNav(n);
+    if (scrollToSummaryAfter){
+      window.requestAnimationFrame(function(){ scrollToSummary(); });
+    }
   }
   showSection(1);
 
