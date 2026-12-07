@@ -223,7 +223,7 @@
         <span class="stat"><b>73</b> books in the canon</span>
         <span class="stat"><b>46</b> Old Testament</span>
         <span class="stat"><b>27</b> New Testament</span>
-        <span class="stat"><b>27</b> sections live — Genesis + Exodus</span>
+        <span class="stat"><b>39</b> sections live — Genesis + Exodus + Numbers</span>
       </div>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#genesis">Start with Genesis, Section 1</a>
@@ -316,12 +316,35 @@
     </div>
   </section>
 
+  <!-- Numbers -->
+  <section id="numbers" aria-labelledby="num-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="num-h">Numbers — the third book</h2>
+        <p>Exodus ended with the tabernacle raised and God’s glory filling it. Numbers follows Israel from Sinai toward the Promised Land — counted, ordered, tested, and carried through forty years of wilderness. Twelve sections, Numbers 1–36, all written in full below.</p>
+      </div>
+      <div class="progress-row">
+        <div class="progress-track" role="progressbar" aria-valuenow="12" aria-valuemin="0" aria-valuemax="12" aria-label="Numbers sections written: 12 of 12">
+          <div class="progress-fill" style="width:100%"></div>
+        </div>
+        <span class="progress-label"><strong>12 of 12</strong> sections written</span>
+      </div>
+      <div class="reader">
+        <nav class="toc" aria-label="Numbers sections">
+          <h3>Numbers in 12 sections</h3>
+          <ol id="numbers-toc-list"></ol>
+        </nav>
+        <article class="panel" id="numbers-panel" aria-live="polite"></article>
+      </div>
+    </div>
+  </section>
+
   <!-- All books -->
   <section id="books" aria-labelledby="books-h">
     <div class="wrap">
       <div class="sec-head">
         <h2 id="books-h">All 73 books</h2>
-        <p>The full Catholic canon, in order. Genesis (15 sections) and Exodus (12 sections) are open now — tap either card to jump straight to its breakdown. Every other book will be broken down the same way — big books into many sections, short books into one.</p>
+        <p>The full Catholic canon, in order. Genesis (15 sections), Exodus (12 sections), and Numbers (12 sections) are open now — tap any card to jump straight to its breakdown. Every other book will be broken down the same way — big books into many sections, short books into one.</p>
       </div>
       <div class="controls">
         <div class="search">
@@ -343,7 +366,7 @@
   <div class="wrap">
     <p class="footer-back"><a class="back-btn" href="https://christianarmory.org" aria-label="Back to Christian Armory — main site"><span class="arr" aria-hidden="true">←</span> Back to Christian Armory</a></p>
     <p><strong>Bible Breakdown</strong> is a companion project to the <a href="https://christianarmory.org">Christian Armory</a>. All Scripture quotations are from the Catholic Public Domain Version (CPDV).</p>
-    <p class="fine">Genesis (15 sections) and Exodus (12 sections) are complete — 27 sections in all. The remaining 71 books follow the same pattern.</p>
+    <p class="fine">Genesis (15 sections), Exodus (12 sections), and Numbers (12 sections) are complete — 39 sections in all. The remaining 70 books follow the same pattern.</p>
   </div>
 </footer>
 
@@ -1222,6 +1245,402 @@
   }
   showExodusSection(1);
 
+  /* ---------- Numbers reader ---------- */
+  var NUMBERS = [
+    { n:1, title:"The Census", range:"Numbers 1–2", ready:true },
+    { n:2, title:"The Levites", range:"Numbers 3–4", ready:true },
+    { n:3, title:"Purity, the Nazirite, and the Blessing", range:"Numbers 5–6", ready:true },
+    { n:4, title:"The Offerings of the Princes", range:"Numbers 7–8", ready:true },
+    { n:5, title:"The Second Passover, the Cloud, and the Trumpets", range:"Numbers 9–10", ready:true },
+    { n:6, title:"The Complaints", range:"Numbers 11–12", ready:true },
+    { n:7, title:"The Spies", range:"Numbers 13–14", ready:true },
+    { n:8, title:"Korah’s Rebellion", range:"Numbers 15–17", ready:true },
+    { n:9, title:"The Priests, the Red Heifer, and Meribah", range:"Numbers 18–20", ready:true },
+    { n:10, title:"The Bronze Serpent and Balaam", range:"Numbers 21–24", ready:true },
+    { n:11, title:"Baal Peor and the New Generation", range:"Numbers 25–30", ready:true },
+    { n:12, title:"War, the Land, and the Inheritance", range:"Numbers 31–36", ready:true }
+  ];
+
+  var NUMBERS_1 = {
+    happens: [
+      "Exodus ended with the tabernacle raised and the glory of God filling it. Numbers opens one month later, still camped at Mount Sinai. Before Israel can march toward the Promised Land, God orders a census: every man twenty years old and above who is able to go to war, counted tribe by tribe, family by family, name by name. Twelve tribal leaders stand with Moses and Aaron to do the counting. The total comes to 603,550 fighting men. The people who left Egypt as slaves now stand as an army.",
+      "One tribe is left out of the count on purpose. The Levites are not numbered for war, because their assignment is different: they carry the tabernacle, guard it, and camp in a ring around it. Then God arranges the whole camp — three tribes to the east, three to the south, three to the west, three to the north, with the tabernacle at the center and Judah leading whenever Israel marches. This is no longer a crowd of escaped slaves. It is an ordered people, and God is in the middle of them."
+    ],
+    verses: [
+      ["Numbers 1:2–3", "Take a total of the entire assembly of the sons of Israel, by their families and houses, and the names of each one, of whomever is of the male sex, from twenty years and above, of all the able-bodied men out of Israel, and you shall number them by their companies, you and Aaron."],
+      ["Numbers 1:45–46", "And the entire number of the sons of Israel by their houses and families, from twenty years and above, who were able to go forth to war, were six hundred three thousand five hundred fifty men."],
+      ["Numbers 1:50", "But appoint them over the tabernacle of the testimony, and all its vessels, and whatever pertains to the ceremonies. They shall carry the tabernacle and all its articles. And they shall be for the ministry, and they shall encamp all around the tabernacle."],
+      ["Numbers 2:2", "Each one shall make camp, by their troops, as well as by their insignia and standards, and by the houses of their kinships, all around the tabernacle of the covenant."]
+    ],
+    themes: [
+      "God knows His people by name — the census counts persons, not just numbers",
+      "Order around God’s presence — the tabernacle at the center, every tribe in its place",
+      "Set apart for worship — the Levites serve at the tabernacle instead of marching to war",
+      "A slave people becomes an army, ready for the road ahead"
+    ],
+    reflect: "God placed the tabernacle at the center of the camp, with every tribe arranged around it. What sits at the center of your days — and what would change if God were there instead?"
+  };
+
+  var NUMBERS_2 = {
+    happens: [
+      "Section 1 left one tribe uncounted. Now God counts the Levites separately — every male from one month old — and explains why they are His. On the night of the Exodus, God struck Egypt’s firstborn and claimed Israel’s firstborn as His own. In their place, He takes the whole tribe of Levi: 22,000 Levites stand in for 22,273 firstborn sons, and the 273 left over are redeemed with five shekels each, paid to Aaron. The Levites are given to Aaron and his sons as helpers, guarding the tabernacle and carrying it whenever Israel moves.",
+      "Each Levitical family has its own burden. The Gershonites carry the curtains and coverings. The Merarites carry the heavy frame — panels, bars, columns, and pegs. The Kohathites carry the holiest things of all: the ark, the table, the lampstand, the altars. But they may never touch them or even look at them uncovered. Aaron and his sons wrap everything first, and only then do the Kohathites lift the poles. Holiness is a gift, and it is also dangerous. Of the Levites, 8,580 men between thirty and fifty are counted for this service."
+    ],
+    verses: [
+      ["Numbers 3:12–13", "I have taken the Levites from the sons of Israel. For the Levites, and all the firstborn who open the womb among the sons of Israel, shall be mine. For every firstborn is mine. From the time that I struck the firstborn in the land of Egypt, I have sanctified for myself whatever is born first in Israel. From man, even to beast, they are mine. I am the Lord."],
+      ["Numbers 3:45", "Take the Levites, in place of the firstborn of the sons of Israel, and the cattle of the Levites, in place of their cattle, and so the Levites shall be mine. I am the Lord."],
+      ["Numbers 4:15", "And when Aaron and his sons have wrapped the Sanctuary and its vessels at the dismantling of the camp, then the sons of Kohath shall enter, so as to carry what has been wrapped. And they shall not touch the vessels of the Sanctuary, lest they die. These are the burdens of the sons of Kohath concerning the tabernacle of the covenant."],
+      ["Numbers 4:49", "Moses took a census of them, according to the word of the Lord, each one according to their office and their burdens, just as the Lord had instructed him."]
+    ],
+    themes: [
+      "Substitution and redemption — the Levites stand in for Israel’s firstborn, and the excess is bought back",
+      "Every family has its burden — curtains, frame, or holy vessels; no one’s service is small",
+      "Holiness handled with reverence — the holiest things are carried covered, never touched",
+      "Given as a gift — the Levites belong to God and are given to Aaron for the people’s sake"
+    ],
+    reflect: "The Levites were taken in place of the firstborn — one life given for another. Where in your life has someone carried a burden that was yours to carry?"
+  };
+
+  var NUMBERS_3 = {
+    happens: [
+      "Before Israel sets out, God gives laws for keeping the camp clean, because He is dwelling in the middle of it. Anyone with a serious skin disease, a bodily discharge, or uncleanness from contact with the dead must stay outside the camp for a time. This is about ritual purity for approaching the holy place, not about a person’s worth — the point is that the camp where God dwells must be kept holy.",
+      "Next comes a law about making things right. When someone sins against a neighbour — cheating, stealing, or breaking trust — they must confess the sin and pay back what was taken, plus a fifth more, to the person they wronged. If that person is gone and there is no one to receive it, the payment goes to the Lord through the priest. Repentance here is not only words: it includes confession and restitution.",
+      "Then comes the law for jealousy, one of the strangest passages in Numbers. If a husband suspects his wife of adultery but there are no witnesses and nothing can be proved, he brings her before the priest with a simple barley offering. The priest prepares “bitter waters” — holy water mixed with dust from the tabernacle floor — writes the curses of the oath in a book, washes the writing into the water, and gives it to the woman to drink after she answers, “Amen, amen.” If she is guilty, the curse falls on her; if she is innocent, she is unharmed and will bear children. Hard as this rite is to read today, notice what it does in its own world: it takes the accusation out of the husband’s hands. He cannot punish her on suspicion alone — the verdict is placed before the Lord, and an innocent woman is publicly vindicated.",
+      "Chapter 6 turns from suspicion to devotion: the vow of the Nazirite. A man or a woman may freely consecrate themselves to the Lord for a set time. During the vow they drink no wine and eat nothing from the grapevine, let their hair grow uncut as a visible sign of consecration, and avoid contact with the dead — even at the funeral of a father or mother. If someone dies suddenly beside them, the vow is broken and must begin again after purification and offerings. When the days are complete, the Nazirite comes to the tabernacle with offerings, shaves the consecrated hair and burns it on the fire under the peace offering, and only then may drink wine again. Holiness here is not only for priests: an ordinary Israelite, man or woman, can offer a season of life wholly to God.",
+      "The section ends with words many Christians still know by heart. God tells Aaron and his sons how to bless Israel: “May the Lord bless you and keep you. May the Lord reveal his face to you and take pity on you. May the Lord turn his countenance toward you and grant peace to you.” The priests speak the blessing and put God’s name on the people — but God Himself gives the blessing: “I will bless them.”"
+    ],
+    verses: [
+      ["Numbers 5:3", "cast out of the camp both male and female, lest they contaminate it while I am dwelling with you.”"],
+      ["Numbers 5:7", "they shall confess their sin, and they shall restore the principle itself, plus a fifth part above it, to any against whom they have sinned."],
+      ["Numbers 5:28", "But if she has not been defiled, she shall be unharmed and she shall bear children."],
+      ["Numbers 6:2", "“Speak to the sons of Israel, and you shall say to them: A man or a woman, when they have made a vow so that they may be sanctified, and when they are willing to consecrate themselves to the Lord,"],
+      ["Numbers 6:5", "During all the time of his separation, no razor shall pass over his head, even until the completion of the day when he is consecrated to the Lord. He shall be holy, letting the hair of his head grow long."],
+      ["Numbers 6:24", "‘May the Lord bless you and keep you."],
+      ["Numbers 6:25", "May the Lord reveal his face to you and take pity on you."],
+      ["Numbers 6:26", "May the Lord turn his countenance toward you and grant peace to you.’"],
+      ["Numbers 6:27", "And they shall invoke my name over the sons of Israel, and I will bless them.”"]
+    ],
+    themes: [
+      "God dwells in the camp: purity laws guard the holiness of the place where God is present among His people.",
+      "Repentance makes restitution: confession is joined to paying back what was taken, and more.",
+      "Judgment belongs to God: even a jealous husband must bring his suspicion before the Lord rather than act on it himself.",
+      "A free offering of oneself: the Nazirite vow is voluntary, open to man or woman, and marked by visible self-denial.",
+      "Blessing is God’s gift: the priests invoke His name over Israel, and He Himself blesses them with keeping, mercy, and peace."
+    ],
+    reflect: "The Nazirite gave God a season of life marked by small, visible sacrifices — is there one concrete thing you could freely give up for a set time to consecrate that time to God?"
+  };
+
+  var NUMBERS_4 = {
+    happens: [
+      "The tabernacle is finished and anointed, and the leaders of the twelve tribes come forward with gifts. First they bring six covered wagons and twelve oxen for the work of moving the tabernacle. Moses gives two wagons to the sons of Gershon and four to the sons of Merari, according to what each family has to carry. The sons of Kohath get none: they carry the holiest things on their own shoulders.",
+      "Then comes the dedication of the altar, and it takes twelve days — one day for each tribe. Every leader brings exactly the same offering: a silver dish and a silver bowl filled with fine flour and oil, a small gold mortar full of incense, animals for a holocaust, a goat for sin, and animals for peace offerings. The chapter repeats the list twelve times, name by name, tribe by tribe. Nobody gives more, nobody gives less, and nobody is skipped. At the end the totals are counted up, and the chapter closes quietly: Moses goes into the tabernacle and hears the voice of God speaking to him from above the ark, between the two cherubim.",
+      "Chapter 8 turns to the Levites themselves. Aaron sets the seven lamps of the lampstand so their light falls toward the table of the bread of the presence. Then the Levites are purified — sprinkled with water, shaved, their garments washed — and brought before the tabernacle with the whole people gathered. The sons of Israel lay their hands on them, and Aaron offers the Levites to the Lord as a gift from Israel. God says plainly why: the Levites are His, taken in place of the firstborn of Israel, whom He claimed for Himself on the night He struck down the firstborn of Egypt. They will serve in the tabernacle and pray for the people, so that no scourge falls on Israel for coming too close to the Sanctuary. Their years of service are set too: from twenty-five to fifty they do the work; after that they assist their brothers and guard what has been entrusted to them."
+    ],
+    verses: [
+      ["Numbers 7:5", "Receive these things from them, in order to serve in the ministry of the tabernacle, and you shall deliver them to the Levites, according to the order of their ministry."],
+      ["Numbers 7:9", "But to the sons of Kohath he gave no wagons or oxen, because they serve in the Sanctuary and they carry their burdens on their shoulders."],
+      ["Numbers 7:11", "And the Lord said to Moses: “Let each of the leaders, on each of the days, offer their gifts for the dedication of the altar.”"],
+      ["Numbers 7:89", "And when Moses entered into the tabernacle of the covenant, to consult the oracle, he heard the voice of One speaking to him from the propitiatory, which is over the ark of the testimony between the two cherubim, and there he also spoke to him."],
+      ["Numbers 8:11", "And Aaron shall offer the Levites as a gift in the sight of the Lord, from the sons of Israel, so that they may serve in his ministry."]
+    ],
+    themes: [
+      "Every tribe, the same gift. Twelve days, twelve identical offerings, each leader named. Before God, no tribe is bigger than another, and the long repetition is the point: each one is counted, each one is seen.",
+      "Holy things are carried close. Wagons are fine for curtains and boards, but the holiest burdens go on shoulders. Some things God does not let us hand off to a machine or another person; they are carried personally, at walking pace.",
+      "People can be a gift. The Levites are not just assigned a job; Israel lays hands on them and offers them, and God receives them in place of the firstborn. Their service is also prayer — they stand between the people and the Sanctuary so Israel can draw near safely.",
+      "Dedication ends in listening. After all the silver, gold, and animals, the chapter’s last word is not the totals but a voice. The altar is dedicated so that God can speak, and Moses can hear."
+    ],
+    reflect: "What is God asking you to carry on your own shoulders rather than hand off — and what would it look like to offer it to Him day by day, the way each tribe brought its gift on its own day?"
+  };
+
+  var NUMBERS_5 = {
+    happens: [
+      "A year after leaving Egypt, Israel is still camped at Mount Sinai, and God tells Moses to keep the Passover again — the first anniversary of the night they were set free. But some men come to Moses with a problem: they have become ritually unclean through contact with a dead body, so they cannot eat the Passover on the appointed day. Their question is a fair one: why should they be shut out from offering to the Lord with everyone else?",
+      "Moses does not guess. He tells them to wait while he consults the Lord — and God makes room for them. Anyone unclean, or away on a journey, may keep the Passover one month later, with exactly the same rules: unleavened bread, nothing left until morning, and not a bone of the lamb broken. Mercy, but not a lowered standard. The opposite case is treated just as seriously: a person who is clean, at home, and simply cannot be bothered is cut off from the people. And the door is open wider than Israel itself — a foreigner living among them who wants to keep the Passover does so under the same rule as the native-born. One law for both.",
+      "Then the section turns to the cloud. Ever since the tabernacle was raised, a cloud has covered it by day, and at night it looks like fire. That cloud is Israel’s marching orders. When it lifts, the camp packs up and moves; where it settles, they camp. Sometimes it stays one night, sometimes two days, sometimes a month or more — and Israel stays put, however long it takes, and moves the moment it rises. They do not set their own pace. God does.",
+      "To run a camp this large, God also gives Moses two silver trumpets, blown by Aaron’s sons. Different signals mean different things: a plain blast gathers the whole assembly, a single trumpet calls the leaders, and a broken, alarm-like sound sets the camps marching in order, east side first, then south. The trumpets also sound in war — a cry for God to remember his people and rescue them — and over the offerings on feast days, so the feasts themselves become a remembrance before God.",
+      "Finally, the waiting ends. On the twentieth day of the second month of the second year, the cloud lifts from the tabernacle, and Israel sets out from Sinai in the order God arranged back in chapter 2: Judah first, then the other tribes by their companies, the Levites carrying the dismantled tabernacle in the middle, and Dan bringing up the rear. Moses invites his Midianite kinsman Hobab to come along as a guide through the desert, promising to share whatever good the Lord gives Israel. Hobab hesitates — he wants to go home — but Moses pleads with him not to leave, and to share in the blessing.",
+      "The ark of the covenant goes ahead of them on the three-day journey, with the cloud over them by day. And Moses gives Israel the words that will mark every departure and every rest from now on: when the ark rises, \"Rise up, O Lord, and let your enemies be scattered\"; when it settles, \"Return, O Lord, to the multitude of the army of Israel.\" The camp is organized, blessed, and finally moving. What comes next will test whether they can trust the God who leads them."
+    ],
+    verses: [
+      ["Numbers 9:11", "In the second month, on the fourteenth day of the month, in the evening, they shall eat it with unleavened bread and wild lettuce."],
+      ["Numbers 9:14", "Likewise, the sojourner and the newcomer, if they are among you, shall observe the Passover to the Lord according to its ceremonies and justifications. The same precept shall be with you, as much for the newcomer as for the native."],
+      ["Numbers 9:17", "And when the cloud that was protecting the tabernacle had been taken up, then the sons of Israel advanced forward, and in the place where the cloud had remained standing, there they made camp."],
+      ["Numbers 10:2", "Make for yourself two trumpets of ductile silver, with which you may be able to call together the multitude when the camp is to be moved."],
+      ["Numbers 10:35", "And when the ark was lifted up, Moses said, “Rise up, O Lord, and let your enemies be scattered, and let those who hate you flee from your face.”"],
+      ["Numbers 10:36", "And when it was set down, he said: “Return, O Lord, to the multitude of the army of Israel.”"]
+    ],
+    themes: [
+      "Mercy that makes room without lowering the standard. God provides a second Passover for those kept away by impurity or travel — but with all the same rules. Being unable is not the same as being unwilling, and God treats the two very differently.",
+      "One law for native and newcomer. The foreigner who joins Israel’s worship stands under the same precept. God’s people were never meant to be a closed circle; Hobab’s invitation says the same thing in story form.",
+      "God sets the pace. The cloud decides when Israel moves and when it waits — a night, a month, however long. Obedience here is not dramatic; it is staying when you want to go and going when you want to stay.",
+      "Worship with order and memory. The trumpets gather, signal, warn, and celebrate. Israel’s life together is meant to be ordered, and its feasts are acts of remembrance before God, not mere routine.",
+      "The Lord goes ahead of his people. The ark leads the march and the cloud covers the camp. Moses’ two short prayers — rise up, return — frame the whole journey: God fights for Israel, and God rests among Israel."
+    ],
+    reflect: "Where in your life right now is God asking you either to wait when you would rather move, or to move when you would rather stay — and what would trusting his pace look like this week?"
+  };
+
+  var NUMBERS_6 = {
+    happens: [
+      "Israel has barely set out from Sinai when the complaining starts. First the people murmur against the Lord over the hardships of the journey, and fire breaks out at the edge of the camp. Moses prays, the fire dies down, and the place is named “The Burning.” It is a warning shot — and it does not take.",
+      "Next comes a craving for meat. The mixed crowd that came up out of Egypt with Israel stirs up the whole camp, and soon everyone is weeping at the door of his tent, remembering Egypt like a menu: the fish, the cucumbers, the melons, the leeks, the onions, the garlic. The manna God rains down every morning — gathered, ground, baked into cakes that taste like bread made with oil — is waved away as nothing. “Our life is dry; our eyes look out to see nothing but manna.” Slavery is remembered fondly; daily bread from heaven is treated as an insult.",
+      "The weight of it crushes Moses. He turns on God in despair: Did I conceive this people? Am I their nurse, to carry them in my bosom all the way to the promised land? “I alone am unable to sustain this entire people, because it is too heavy for me.” He would rather die than carry them alone. God’s answer comes in two parts. First, relief: seventy elders of Israel are gathered at the tabernacle, and God takes from the Spirit that is on Moses and gives it to them, so they share the burden. When two of the seventy, Eldad and Medad, receive the Spirit back in the camp and begin to prophesy there, Joshua wants Moses to stop them. Moses refuses: “Why are you jealous on my behalf? Who decides that any of the people may prophesy and that God may give to them his Spirit?”",
+      "Second, the meat. God promises flesh not for a day or two but for a whole month — until it comes out of their nostrils and turns to nausea — because in weeping for Egypt they have rejected the Lord who is in their midst. Moses protests the arithmetic: six hundred thousand footmen, and meat for a month? God answers with a question: “Can the hand of the Lord be ineffective?” Then a wind from the Lord drives quails in from the sea until they lie around the camp a day’s journey in every direction, two cubits deep. The people gather all day, all night, and all the next day; the one who gathered least gathered ten homers. But while the flesh is still between their teeth, the Lord strikes them with a great plague, and the place is buried under a name: the Graves of Lust. From there Israel moves on to Hazeroth.",
+      "At Hazeroth the complaint comes from inside Moses’ own family. Miriam and Aaron speak against their brother because of his wife, an Ethiopian — but the real grievance slips out: “Has the Lord spoken only through Moses? Has he not also spoken similarly to us?” Moses says nothing in his own defence; the text pauses to tell us he was “exceedingly meek, beyond all the men who were living upon the earth.” God summons all three to the tabernacle and settles it himself. Ordinary prophets receive visions and dreams, he says, “but it is not so with my servant Moses, who is the most faithful in all my house. For I speak with him mouth to mouth, and plainly.” When the cloud lifts, Miriam stands white with leprosy, like snow. Aaron begs Moses not to hold the sin against them, and Moses — the wronged brother — cries out for the sister who spoke against him: “O God, I beg you: heal her.” She is healed, but she must spend seven days outside the camp, and the whole people wait where they are until she is brought back."
+    ],
+    verses: [
+      ["Numbers 11:5–6", "We remember the fish that we ate freely in Egypt; we call to mind the cucumbers, and melons, and leeks, and onions, and garlic. Our life is dry; our eyes look out to see nothing but manna."],
+      ["Numbers 11:17", "so that I may descend and speak to you. And I will take from your spirit, and I will deliver it to them, so that, with you, they may sustain the burden of the people, and so that you will not be weighed down alone."],
+      ["Numbers 11:23", "Can the hand of the Lord be ineffective? Soon now, you shall see whether my word will be fulfilled in this work."],
+      ["Numbers 11:29", "Why are you jealous on my behalf? Who decides that any of the people may prophesy and that God may give to them his Spirit?"],
+      ["Numbers 12:3", "(for Moses was a man exceedingly meek, beyond all the men who were living upon the earth)"],
+      ["Numbers 12:7–8", "But it is not so with my servant Moses, who is the most faithful in all my house. For I speak with him mouth to mouth, and plainly. And not through enigmas and figures does he perceive the Lord. Therefore, why were you not afraid to disparage my servant Moses?"],
+      ["Numbers 12:13", "And Moses cried out to the Lord, saying, ‘O God, I beg you: heal her.’"]
+    ],
+    themes: [
+      "Nostalgia for slavery. Egypt is remembered as a feast and forgotten as a prison. Ingratitude edits the past: the chains drop out of the story and only the garlic remains. Meanwhile the manna — God’s daily, miraculous provision — becomes “nothing but” because it is familiar. The complaint is never really about the menu; God names it plainly as rejecting the Lord in their midst.",
+      "Getting what we demand. The quails are both gift and judgment. God gives Israel exactly what it screamed for, in overwhelming abundance, and the abundance itself becomes the punishment. The Graves of Lust stand as a monument to a hard truth: sometimes the most dangerous answer to prayer is yes.",
+      "The burden shared, the Spirit shared. Moses’ despair is honest, and God does not rebuke him for it — he answers it. The remedy for an unbearable burden is not a stronger Moses but seventy elders carrying it with him, by the same Spirit. And when the Spirit falls outside the expected place, on Eldad and Medad in the camp, Moses will not hoard it. A true leader is not jealous for his own honour; he wishes the gift on everyone.",
+      "Meekness and intercession. Moses is the meekest man on earth, and meekness here is strength under control: he does not defend himself against his own brother and sister, so God defends him. Then, vindicated, his first act is to pray for the one who attacked him — as he prayed for the people at the Burning. Again and again the mediator stands between a holy God and a complaining people, and the fire stops.",
+      "Sin, penance, and a people who wait. Miriam is forgiven and healed, but she still spends seven days outside the camp, and Israel does not move on without her. Restoration is real, and so are consequences; the whole community bears the delay together rather than leaving her behind."
+    ],
+    reflect: "Where are you remembering Egypt’s menu and forgetting the manna — what daily gift from God have you started calling “nothing but”?"
+  };
+
+  var NUMBERS_7 = {
+    happens: [
+      "Israel is camped at Kadesh in the desert of Paran, on the edge of the promised land. At the Lord’s command, Moses sends twelve men — one leader from each tribe, including Caleb of Judah and Joshua of Ephraim — to examine Canaan: the land, its people, its cities, its soil, and to bring back some of its fruit. They travel the length of the land for forty days. At the Torrent of the Cluster of Grapes they cut a vine so heavy with grapes that two men carry it on a board, along with pomegranates and figs.",
+      "They return with good news and bad. The land truly “flows with milk and honey” — the fruit proves it. But ten of the twelve insist the people there are too strong, the cities too well walled, and the sons of Anak are giants beside whom Israel seemed like locusts. Caleb urges the people to go up and take the land; the other ten spread fear through the camp.",
+      "That night the whole crowd weeps and murmurs against Moses and Aaron. They wish they had died in Egypt, talk of choosing a new leader, and plan to go back. Joshua and Caleb tear their garments and plead with them: the land is very good, the Lord is with us, do not be afraid. The crowd answers by reaching for stones — and at that moment the glory of the Lord appears over the tent of meeting.",
+      "The Lord threatens to strike the people down and make a greater nation from Moses. Moses intercedes, as he did after the golden calf: what will Egypt and the nations say? He appeals to God’s own words — patient, full of mercy — and begs forgiveness. God forgives, but the consequence stands. This generation, which saw his signs and tested him ten times, will not enter the land. Everyone numbered from twenty years old and up who murmured will die in the wilderness — except Caleb and Joshua. Their children, the very ones they feared would become prey, will be led in. Israel will wander forty years, a year for each of the forty days the spies spent in the land. The ten spies who disparaged the land die at once, struck down before the Lord.",
+      "The people mourn, then try to undo it their own way: at first light they climb the mountain to enter the land after all. Moses warns them the Lord is not with them in this. They go anyway, without the ark and without Moses, and the Amalekites and Canaanites drive them back as far as Hormah. The door they refused to walk through in faith cannot be forced open in regret."
+    ],
+    verses: [
+      ["Numbers 13:28", "We went into the land, to which you sent us, which, it is true, flows with milk and honey, as one can know by these fruits."],
+      ["Numbers 13:34", "There, we saw some monsters among the sons of Anak, of the race of giants; by comparison with them, we seemed like locusts."],
+      ["Numbers 14:9", "Do not choose to be rebellious against the Lord. And do not fear the people of this land, for, like bread, so are we able to devour them. All protection has withdrawn from them. The Lord is with us. Do not be afraid."],
+      ["Numbers 14:20", "I have forgiven them according to your word."],
+      ["Numbers 14:24", "My servant Caleb, who, being full of another spirit, has followed me, I will lead into this land, through which he has wandered, and his offspring shall possess it."],
+      ["Numbers 14:33", "Your sons shall wander in the desert for forty years, and they shall bear your fornication, until the carcasses of their fathers are consumed in the desert."]
+    ],
+    themes: [
+      "Fear versus faith: all twelve spies saw the same land and the same giants. Ten saw obstacles; Caleb and Joshua saw God’s promise. The difference was not the facts — it was trust.",
+      "Forgiveness with consequences: God truly forgives at Moses’ prayer, yet this generation still loses the land. Mercy and consequence stand together; being forgiven does not always undo what unbelief has cost.",
+      "Intercession: Moses pleads for the very people who wanted to stone Joshua and Caleb, and God forgives “according to your word.”",
+      "The children inherit what the parents refused: the little ones the people feared would become prey are the ones God leads into the land.",
+      "Presumption is not faith: climbing the mountain after refusing to enter is disobedience dressed as courage. Trusting God includes trusting his timing."
+    ],
+    reflect: "Where in your life are you seeing giants instead of God’s promise — and what would it look like to trust him there this week?"
+  };
+
+  var NUMBERS_8 = {
+    happens: [
+      "After the disaster of the spies, God still speaks to Israel about life in the land he has promised. Chapter 15 gives laws for that future: when the people offer sacrifices, flour, oil, and wine are to accompany them; when they eat bread from the land, the first portion belongs to the Lord. Native Israelite and newcomer alike stand under the same law. Even after judgment, the promise has not been cancelled — God is still preparing his people for a home.",
+      "The chapter also draws a sharp line between sins committed in ignorance and sins committed in defiance. An unintentional failure can be brought before the priest, offered for, and forgiven. But the person who sins \"through arrogance,\" despising the word of the Lord, cuts himself off from the people. A man found gathering wood on the Sabbath is put to death at the Lord's command — a hard scene that shows how seriously Israel was to take the day God had made holy. Then God gives the people a gentler, daily reminder: tassels with a hyacinth ribbon on the corners of their cloaks, so that seeing them, they would remember his commandments instead of following their own eyes.",
+      "Then comes the rebellion. Korah, a Levite, joins with Dathan and Abiram of the tribe of Reuben and 250 leading men of the assembly, and together they confront Moses and Aaron: \"the entire multitude is of holy ones, and that the Lord is among them. Why do you elevate yourselves above the people of the Lord?\" It sounds like a plea for equality, but Moses sees what lies beneath it. The Levites had already been brought near to serve at the tabernacle; now Korah wants the priesthood too. Moses falls on his face and leaves the verdict to God: in the morning, each man is to bring a censer of incense, and the Lord will show whom he has chosen. Dathan and Abiram refuse even to come, twisting history as they do — Egypt, of all places, becomes in their mouths \"a land that was flowing with milk and honey.\"",
+      "God's answer is terrible. At Moses' word the earth opens and swallows Korah's company with their tents and everything they own, and fire from the Lord consumes the 250 men offering incense. Their bronze censers are hammered into plates and fixed to the altar as a permanent memorial: no one who is not of Aaron's line is to approach and offer incense. Yet the very next day the whole assembly turns on Moses and Aaron — \"You have put to death the people of the Lord\" — and a plague breaks out among them. Moses sends Aaron running into the midst of the people with a censer, and Aaron stands between the dead and the living, praying for the very people who had just accused him. The plague stops, but 14,700 have already died.",
+      "Finally, God settles the question with a sign of life rather than death. Each tribe brings a rod, with Aaron's name written on the rod of Levi, and the rods are placed before the Lord in the tabernacle overnight. By morning Aaron's rod has budded, blossomed, and borne almonds. It is kept in the tabernacle as a sign, so that the complaints would cease. The people are left shaken — \"Whoever approaches to the tabernacle of the Lord dies\" — but the lesson stands: the priesthood is God's gift to give, not a prize to seize."
+    ],
+    verses: [
+      ["Numbers 15:38–40", "Speak to the sons of Israel, and you shall tell them to make for themselves hems at the corners of their cloaks, placing in them ribbons of hyacinth, so that, when they see these, they may remember all the commandments of the Lord, and they may not follow their own thoughts and eyes, fornicating in various ways, but instead, they, being more mindful of the precepts of the Lord, may do them and may be holy to their God."],
+      ["Numbers 15:30", "Yet truly, the soul who commits any of these acts through arrogance, whether he is a citizen or a sojourner, because he has rebelled against the Lord, shall perish from among his people."],
+      ["Numbers 16:3", "And when they had stood against Moses and Aaron, they said: “Let it be sufficient for you that the entire multitude is of holy ones, and that the Lord is among them. Why do you elevate yourselves above the people of the Lord?”"],
+      ["Numbers 16:48", "And standing between the dead and the living, he prayed for the people, and the scourge ceased."],
+      ["Numbers 17:7–8", "And when Moses had placed these before the Lord, in the tabernacle of the testimony, returning on the following day, he found that the rod of Aaron for the house of Levi, had germinated, and that the swelling buds had opened into flowers, which, spreading their petals, were formed into those of an almond tree."]
+    ],
+    themes: [
+      "The promise survives judgment: God gives laws for life in the land even to a generation that will die in the wilderness — his purpose for Israel has not changed.",
+      "Ignorance and arrogance: God makes generous provision for sins committed unknowingly, but defiant, knowing rebellion is another matter entirely.",
+      "Visible reminders: tassels on a cloak, bronze plates on the altar, a blossoming rod in the tabernacle — God teaches his people through things they can see and touch.",
+      "Holiness is received, not seized: all Israel is holy, yet God still assigns distinct callings; ministry is his gift, not something to grab.",
+      "Intercession: Moses pleads for the rebels, and Aaron stands between the dead and the living for the people who accused him — a picture Christians have long seen as pointing to Christ the mediator."
+    ],
+    reflect: "Korah dressed ambition in the language of fairness. Where in your own life might you be calling something \"standing up for what's right\" when, underneath, it is really envy of a place God has given to someone else?"
+  };
+
+  var NUMBERS_9 = {
+    happens: [
+      "After Korah’s rebellion, God settles the question of who serves at the altar. Aaron and his sons are the priests: they guard the priesthood, serve at the altar and beyond the veil, and carry the responsibility for the Sanctuary. The other Levites are given to them as helpers — they watch over the tabernacle and do its work, but they must not approach the sacred vessels or the altar. The boundary is not about importance; it is about protection. To come near God’s holiness in the wrong way is deadly, so God himself sets the order of service.",
+      "The priests and Levites are then provided for. Aaron’s family receives the first-fruits and the offerings Israel brings to the Lord, and the Levites receive the tithes of Israel for their ministry in the tabernacle. In return, the Levites offer the best tenth of what they receive to Aaron the priest. But neither priests nor Levites receive a share of the land like the other tribes. God tells Aaron plainly: “I am your portion and your inheritance.” Their living comes from the people’s worship, and God himself is their share.",
+      "Chapter 19 gives Israel a remedy for the uncleanness that comes from death. A red cow without blemish, one that has never carried a yoke, is slaughtered outside the camp by Eleazar the priest. Its blood is sprinkled seven times toward the tabernacle, and the whole animal is burned with cedar wood, hyssop, and scarlet thread. A clean man gathers the ashes and stores them outside the camp in a pure place. Later, the ashes are mixed with living water, and anyone who has touched a dead body — and is therefore unclean for seven days — is sprinkled with this water on the third day and again on the seventh, and so is cleansed. In a camp where people are dying in the wilderness, God makes a way for the defiled to be made clean and to return.",
+      "Chapter 20 opens at Kadesh, where Miriam dies and is buried. Once again there is no water, and once again the people quarrel with Moses and Aaron: why did you bring us out of Egypt to die in this wretched place? Moses and Aaron fall on their faces before the Lord, and God tells Moses to take the rod, gather the people, and speak to the rock, and it will give water. But Moses, exasperated, calls the people “rebellious and unbelieving” and strikes the rock twice with the rod. Water pours out in abundance, and everyone drinks — but God judges Moses and Aaron for not believing him and not sanctifying him before the people. They will not lead Israel into the promised land. The place is called the Water of Contradiction: Meribah.",
+      "Israel then asks Edom for passage through its land, promising to stay on the public road and pay for any water they drink. Edom refuses and comes out armed, so Israel turns away rather than fight its brother nation. The section ends at Mount Hor, where Aaron dies. Before the whole multitude, Moses strips Aaron of his priestly vestments and puts them on his son Eleazar. Aaron is gathered to his people on the mountain top, and all Israel weeps for him for thirty days. The generation that left Egypt is passing away — Miriam and Aaron are gone, and even Moses now knows he will not enter the land."
+    ],
+    verses: [
+      ["Numbers 18:20", "And the Lord said to Aaron: “In their land, you shall possess nothing; neither shall you have a portion among them. I am your portion and your inheritance in the midst of the sons of Israel."],
+      ["Numbers 19:9", "Then a clean man shall gather the ashes of the cow, and he shall pour them out beyond the camp, in a very pure place, so that they may be preserved for the multitude of the sons of Israel, and for the water of aspersion, because the cow was burned for sin."],
+      ["Numbers 19:11–12", "Whoever touches the corpse of a man, and is, because of this, unclean for seven days, shall be sprinkled from this water on the third and seventh days, and so shall he be cleansed. But if he was not sprinkled on the third day, he is not able to be cleansed on the seventh."],
+      ["Numbers 20:8", "“Take the rod, and gather the people, you and your brother Aaron, and speak to the rock before them, and it shall bestow waters. And when you have brought forth water from the rock, the entire multitude and their cattle shall drink.”"],
+      ["Numbers 20:12", "And the Lord said to Moses and Aaron, “Because you did not believe me, so as to sanctify me before the sons of Israel, you shall not lead this people into the land, which I will give to them.”"],
+      ["Numbers 20:29–30", "And when Aaron had died at the top of the mountain, Moses came down with Eleazar. And the entire multitude, seeing that Aaron lay dead, wept over him for thirty days, throughout all their families."]
+    ],
+    themes: [
+      "God himself is the inheritance. The priests and Levites receive no land, because the Lord is their portion; those who serve at the altar live from the offerings of God’s people and from God himself.",
+      "Holiness has God-given boundaries. After Korah, the order of priestly service is set down clearly — not to exalt one family, but so that Israel can draw near to a holy God without dying.",
+      "God provides cleansing from death. The ashes of the red cow, mixed with living water, purify those defiled by contact with the dead; the Letter to the Hebrews later points to these ashes as a foreshadowing of the far greater cleansing Christ brings.",
+      "Obedience includes the manner, not just the result. The water still flows at Meribah, but Moses struck where God said speak — and even Moses and Aaron are held to account. No leader stands above God’s word.",
+      "A generation is passing. Miriam and Aaron die, Eleazar receives the vestments, and Moses learns he will not enter the land. God’s promise moves forward even as its first servants are gathered to their fathers."
+    ],
+    reflect: "God told Aaron, “I am your portion” — where is he asking you to trust him as your portion, and to obey him in the way he asked, not merely to get the result you want?"
+  };
+
+  var NUMBERS_10 = {
+    happens: [
+      "Israel is on the move again, and winning. King Arad attacks them and is defeated, his cities destroyed at a place renamed Hormah. Then the road turns hard: to circle around Edom, the people trudge back toward the Red Sea, and the old complaint returns — no bread, no water, and disgust at the manna, “this very light food.” This time fiery serpents come among them, and many die. The people confess their sin and beg Moses to pray. God’s remedy is strange and simple: Moses makes a bronze serpent and raises it on a sign, and everyone who has been bitten and looks at it lives. The very image of the thing killing them becomes, lifted up, the means of their healing.",
+      "The journey continues north along the edge of Moab. At a well, Israel sings. Then two kings refuse them passage and come out to fight: Sihon of the Amorites and Og of Bashan. Both are defeated, and Israel settles in their land, east of the Jordan. They have arrived at the plains of Moab, across from Jericho — the promised land is in sight.",
+      "That sight terrifies Balak, king of Moab. Rather than fight, he tries to hire a curse. He sends for Balaam, a seer from far away, with the price of divination in hand: come and curse this people, “for I know that he whom you bless shall be blessed, and he whom you curse shall be cursed.” God tells Balaam plainly: do not go, do not curse them, for they are blessed. Balak sends grander messengers with promises of honour and riches. Balaam answers that even a house full of silver and gold could not make him change God’s word — yet he asks God again, and is permitted to go, speaking only what God commands.",
+      "On the road, the angel of the Lord stands in the way with a drawn sword, and only the donkey sees him. Three times she turns aside; three times Balaam beats her. Then God opens the donkey’s mouth, and she asks the question Balaam should have asked himself: what have I done to you? God opens Balaam’s eyes, and the seer who was hired to see Israel’s doom learns he could not even see what his donkey saw.",
+      "What follows is almost comedy. Balak builds seven altars, offers seven calves and seven rams, and Balaam blesses Israel. Balak moves him to another hilltop, hoping a different view will change the verdict. Seven more altars — and Balaam blesses Israel again: God does not lie or change His mind; He has blessed, and the blessing cannot be hindered. A third hilltop, seven more altars, and this time Balaam, seeing Israel camped tribe by tribe, blesses them a third time in words of real beauty: “How beautiful are your tabernacles, O Jacob, and your tents, O Israel!” Balak claps his hands in fury and sends him home unpaid. Before leaving, Balaam speaks one last prophecy, looking far beyond Balak: “A star shall rise out of Jacob, and a rod shall spring up from Israel.” The curse that was bought and paid for never lands. Israel, who does not even know any of this is happening, remains blessed."
+    ],
+    verses: [
+      ["Numbers 21:8", "Make a bronze serpent, and place it as a sign. Whoever, having been struck, gazes upon it, shall live."],
+      ["Numbers 21:9", "Therefore, Moses made a bronze serpent, and he placed it as a sign. When those who had been struck gazed upon it, they were healed."],
+      ["Numbers 22:12", "Do not go with them, and do not curse the people, for they are blessed."],
+      ["Numbers 23:19", "God is not like a man, so that he would lie, nor is he like a son of man, so that he would be changed. Therefore, having spoken, will he not act? Has he ever spoken, and not fulfilled?"],
+      ["Numbers 24:5", "How beautiful are your tabernacles, O Jacob, and your tents, O Israel!"],
+      ["Numbers 24:17", "I shall see him, but not presently. I shall gaze upon him, but not soon. A star shall rise out of Jacob, and a rod shall spring up from Israel."]
+    ],
+    themes: [
+      "Healing by looking up. The bronze serpent does not remove the serpents; it heals those who turn and look. Jesus Himself takes up this image: as Moses lifted up the serpent in the desert, so must the Son of Man be lifted up (John 3:14). The sign points beyond itself — which is why, centuries later, when Israel began burning incense to it, Hezekiah broke it in pieces (2 Kings 18:4). A gift of God must never become an idol.",
+      "God cannot be hired. Balak treats blessing and curse as things money and altars can purchase, and keeps changing the scenery hoping God will change His mind. Balaam’s answer stands over the whole episode: God does not lie, and what He has blessed cannot be cursed. The blessing on Israel rests on God’s faithfulness, not on Israel’s performance — Israel is, at that very moment, unaware and undeserving.",
+      "God speaks through unlikely mouths. A donkey sees the angel first; a pagan seer hired for a curse delivers some of Scripture’s most beautiful blessings and a prophecy of the coming King. God’s word is not limited by the worthiness of the messenger — though the messenger, like Balaam, is still answerable for his own heart.",
+      "The star. Balaam’s last oracle looks past Moab to a ruler still to come. The Church has long read the star out of Jacob as pointing to Christ, whose coming was announced by a star to other seekers from the east (Matthew 2)."
+    ],
+    reflect: "Balak kept moving Balaam to a new hilltop, hoping God would see things differently. Where in your life are you tempted to change the scenery — new arguments, new settings, new company — rather than accept a word from God you have already heard clearly?"
+  };
+
+  var NUMBERS_11 = {
+    happens: [
+      "Balaam could not curse Israel from the outside, so Israel brings disaster on itself from the inside. Camped at Shittim, the people begin sleeping with the daughters of Moab, accept invitations to their sacrifices, eat, and bow down to their gods. Israel is joined to Baal of Peor, and a plague breaks out. Moses orders the judges to execute the men who have joined themselves to the idol. While the congregation is weeping at the door of the tabernacle, an Israelite leader, Zimri, brazenly brings a Midianite woman, Cozbi, into the camp in full view of everyone. Phinehas, son of Eleazar the priest, rises, follows them, and kills them both. The plague stops — but 24,000 have already died. God then gives Phinehas a covenant of peace: the covenant of an everlasting priesthood for him and his descendants, because he was zealous for his God and made expiation for Israel.",
+      "After the plague, God orders a second census. The first census, back in Numbers 1, counted the generation that came out of Egypt. This one, taken on the plains of Moab across the Jordan from Jericho, counts their children: 601,730 men of fighting age, tribe by tribe and family by family. The land, God says, will be divided among these people by lot, larger tribes receiving larger portions. The Levites are counted separately — 23,000 males from a month old — and receive no land inheritance with the others. Then comes the quiet, sobering note that closes the chapter: of everyone counted at Sinai nearly forty years earlier, not one remains, except Caleb and Joshua. The old generation is gone. A new generation stands ready to enter.",
+      "Among the new generation, five sisters step forward: Mahlah, Noa, Hoglah, Milcah, and Tirzah, the daughters of Zelophehad. Their father died in the wilderness leaving no sons, and under the custom of the day his name and inheritance would simply disappear. They stand before Moses, Eleazar, and the leaders at the door of the tabernacle and make their case: why should our father's name be taken away because he had no son? Give us a possession among our father's kinsmen. Moses does not decide it himself — he brings their case before the Lord. And God answers plainly: the daughters of Zelophehad are asking for something just. They receive their father's inheritance, and a standing law follows for all Israel: if a man dies without a son, his inheritance passes to his daughter, then to his brothers, then to his father's brothers, then to his nearest kin.",
+      "Then God tells Moses to climb Mount Abarim and look at the land He is giving Israel — because Moses, like Aaron before him, will die before entering it, on account of the waters of Meribah. Moses' response is not complaint but intercession: he asks God to appoint a man over the congregation, so the people will not be like sheep without a shepherd. God names Joshua, son of Nun, a man in whom the Spirit is. Moses lays his hands on him before Eleazar and the whole congregation and gives him a portion of his glory, so Israel will listen to him. The leadership of God's people passes, publicly and peacefully, from the man who led them out of Egypt to the man who will lead them in.",
+      "The section closes with two chapters of worship and one of vows — the shape of life for the generation about to settle in the land. Chapter 28 sets out the calendar of offerings: two lambs every day, morning and evening, without fail; extra offerings on the Sabbath and at each new moon; then the great feasts — Passover and the seven days of unleavened bread, the day of first-fruits after the weeks are fulfilled. Chapter 29 continues through the seventh month: the day of the sounding of trumpets, the day when Israel afflicts its soul, and the seven-day solemnity with its long procession of offerings, thirteen calves on the first day stepping down to seven on the seventh, and an eighth day of solemn assembly. Finally, chapter 30 deals with vows: a man who vows to the Lord must not break his word. A young woman's vow in her father's house, or a wife's vow in her husband's house, stands if the father or husband hears it and says nothing, and is annulled if he objects the day he hears it; widows and divorced women are bound by what they vow. Before Israel takes the land, God orders its days around the altar and its speech around kept promises."
+    ],
+    verses: [
+      ["Numbers 25:12–13", "Because of this, say to him: Behold, I give to him the peace of my covenant. And the covenant of the everlasting priesthood shall be as much for him as for his offspring. For he was zealous on behalf of his God, and he has made expiation for the wickedness of the sons of Israel."],
+      ["Numbers 26:65", "For the Lord had foretold that all would die in the wilderness. And not one of them remained, except Caleb the son of Jephunneh, and Joshua the son of Nun."],
+      ["Numbers 27:6", "The daughters of Zelophehad are asking for something just. So give them a possession among the kinsmen of their father, and let them succeed him in his inheritance."],
+      ["Numbers 27:16–17", "May the Lord, the God of the spirits of all flesh, provide a man, who may be over this multitude, and who may be able to exit and enter before them, and who may lead them out or lead them in: lest the people of the Lord be like sheep without a shepherd."],
+      ["Numbers 27:18", "Take Joshua, the son of Nun, a man in whom the Spirit is, and place your hand upon him."],
+      ["Numbers 28:3", "These are the sacrifices which you must offer: Two immaculate one-year-old lambs each day as a perpetual holocaust."],
+      ["Numbers 30:3", "If any man makes a vow to the Lord, or binds himself by an oath, he shall not make his word null and void, but all that he has promised, he shall fulfill."]
+    ],
+    themes: [
+      "The curse that could not land, and the compromise that did. Balaam, hired to curse Israel, could only bless. But at Peor, Israel does to itself what no enemy could do: it joins itself to another god. The danger was never really Balak's altars on the hilltops; it was the invitations at the foot of the hill. Phinehas's zeal stops the plague, and God honours it with a covenant of peace and an everlasting priesthood. Read in its place, his act is a priestly expiation that turns away wrath from the whole people — a shadow, Christians confess, of the true Priest whose offering makes expiation once for all — not a licence for private violence in God's name.",
+      "A new generation, and a just appeal heard. The second census is a roll call of children who did not choose the wilderness but will inherit the promise. Into that roll call step five sisters with no brother to carry their father's name, and God sides with them: they are asking for something just. Moses models how to handle a case the existing custom does not cover — he carries it to God rather than dismissing it — and the law itself grows to protect the vulnerable. Inheritance in Israel is not merely property; it is a name, a place, and a share in the promise, and God will not let it vanish because a father had only daughters.",
+      "Sheep need a shepherd. Told he will see the land but not enter it, Moses spends his prayer not on himself but on the flock. God answers with Joshua: a man in whom the Spirit is, commissioned by the laying on of hands before the whole congregation, given a portion of Moses' glory, and guided by Eleazar's consultation of the Lord. Authority in Israel is received, not seized — handed over in public, under God. The image Moses uses, sheep without a shepherd, echoes down the centuries to Jesus, who looks on the crowds with the same compassion and calls Himself the Good Shepherd (Matthew 9:36; John 10).",
+      "Ordered days, kept words. Before a single acre is conquered, God gives the new generation a calendar: lambs morning and evening, Sabbaths, new moons, Passover, first-fruits, trumpets, the day of afflicting the soul, the long feast of the seventh month. Life in the land is to be measured by worship, not merely by harvests and battles — the daily offering never stops, feast or ordinary day. And alongside the calendar stands the law of vows: what is promised to God must be fulfilled. A people formed by daily sacrifice is a people whose word can be trusted."
+    ],
+    reflect: "Balaam could not curse Israel from the outside, yet Israel stumbled over an invitation from the neighbours. Where are you guarding carefully against outside pressure while tolerating a compromise closer to home — and what would it take to bring that case, like the daughters of Zelophehad, honestly before God?"
+  };
+
+  var NUMBERS_12 = {
+    happens: [
+      "The book ends on the plains of Moab, across the Jordan from Jericho, with Israel close enough to see the land it has not yet entered. First comes a hard chapter. The Lord tells Moses to avenge Israel on the Midianites — the people whose women, at Balaam's suggestion, had drawn Israel into the sin of Peor — and then Moses will be gathered to his people. Twelve thousand men go to war, a thousand from each tribe, with Phinehas the priest carrying the holy vessels and trumpets. They defeat Midian, kill its five kings, and kill Balaam too. When they bring back captives and spoil, Moses is angry that the women were spared, since they were the ones who had led Israel astray at Peor, and he orders the boys and the women who had known men to be put to death, keeping only the young girls. It is one of the most severe passages in the book, and the text does not soften it. Even victory leaves the soldiers unclean: they must stay outside the camp seven days and be purified, and everything captured must be cleansed by fire or water before it enters the camp. The spoil is then divided equally between those who fought and the rest of the people, with a portion set apart for the Lord and given to the priests, and a portion for the Levites. When the commanders count their men, not one is missing, and they bring the gold they found as an offering.",
+      "Then the tribes of Ruben and Gad, who have very many cattle, ask for the fertile land east of the Jordan instead of crossing over. Moses hears an echo of the spies forty years earlier and rebukes them sharply: \"Should your brothers go to battle, while you sit here?\" They answer with a promise — they will build pens for their flocks and fortified cities for their families, but their fighting men will cross the Jordan armed, ahead of the other tribes, and not come home until every tribe has its inheritance. Moses accepts on those terms, and warns them that if they break their word, their sin will overtake them. So Ruben, Gad, and half the tribe of Manasseh receive their land on the east side.",
+      "Next, Moses writes down the whole journey, camp by camp, from Rameses in Egypt to the plains of Moab — every stop of forty years named in order, including Mount Hor, where Aaron died at one hundred twenty-three. The list is a memory the people can carry. Then the Lord gives the orders for entering Canaan: drive out its inhabitants, break their idols, and divide the land by lot, more to the larger tribes and less to the smaller. If Israel leaves the inhabitants in place, they will become like spikes in their eyes and lances in their sides.",
+      "The boundaries of the land are then drawn — south to the wilderness of Sin, west to the Great Sea, north toward Hamath, east down the Jordan to the Sea of Salt — and the men who will divide it are named: Eleazar the priest, Joshua, and one leader from each of the nine and a half tribes still to receive land, Caleb among them.",
+      "The Levites, who receive no territory of their own, are given forty-eight cities scattered through the other tribes' land, with pasture around them. Six of those cities are cities of refuge, three on each side of the Jordan, where someone who has killed another person unwillingly can flee and be safe from the dead person's kinsman until his case is judged. The law carefully separates murder — done in hatred, with iron, stone, or wood — from an accident done without hatred. A murderer is put to death on the testimony of witnesses, never on one person's word alone, and no money can buy his life back. The innocent fugitive stays in the city of refuge until the high priest dies, and then may go home. The reason given reaches beyond law: bloodshed pollutes the land, and the land must stay clean because the Lord himself lives among his people.",
+      "The book closes where an earlier question left off. The daughters of Zelophehad, who were granted their father's inheritance, must marry within their own tribe, so that their land does not pass to another tribe and the inheritance stays whole. They do as ordered. And the last verse leaves Israel still camped on the plains of Moab, opposite Jericho — the promise in sight, the crossing still ahead. That is where Deuteronomy will pick up."
+    ],
+    verses: [
+      ["Numbers 31:49", "We, your servants, have taken a census of the number of the fighting men, whom we had under our hand, and indeed not one was lacking."],
+      ["Numbers 32:23", "But if you do not do what you have said, no one could doubt that you will have sinned against God. And know this: your sin shall overtake you."],
+      ["Numbers 33:53", "cleansing the land and living in it. For I have given it you as a possession,"],
+      ["Numbers 35:11", "discern which cities ought to be for the protection of fugitives who have shed blood unwillingly."],
+      ["Numbers 35:34", "And so shall your possession be cleansed, while I myself am abiding with you. For I am the Lord, who lives among the sons of Israel."],
+      ["Numbers 36:13", "These are the commandments and judgments which the Lord ordered by the hand of Moses to the sons of Israel, in the plains of Moab, above the Jordan, opposite Jericho."]
+    ],
+    themes: [
+      "The promise taking shape: after forty years of wandering, the land gets borders, a method of division, and named men to divide it. What was a promise to Abraham is becoming a map.",
+      "No tribe sits out: Ruben and Gad may settle early, but only if their men fight beside their brothers until everyone is settled. The inheritance is shared work.",
+      "Memory as a duty: the camp-by-camp list in chapter 33 turns forty years of wandering into something written down and carried forward, graves and all.",
+      "Justice with mercy built in: the cities of refuge protect the innocent from revenge while still judging the guilty — intention matters, one witness is never enough, and a murderer's life cannot be bought.",
+      "A clean land for a present God: purification after battle, refuge laws, and inheritance rules all serve one reason — the Lord lives among his people, so the place they live must be kept clean.",
+      "The inheritance preserved: from the daughters of Zelophehad to the tribal lots, the closing chapters guard what each family has been given, so it is not lost, sold off, or quietly transferred away."
+    ],
+    reflect: "Israel ends the book camped within sight of the promise, with the crossing still ahead — where in your own life are you being asked to prepare faithfully for something God has shown you but not yet given?"
+  };
+
+  var NUMBERS_SECTIONS = { 1: NUMBERS_1, 2: NUMBERS_2, 3: NUMBERS_3, 4: NUMBERS_4, 5: NUMBERS_5, 6: NUMBERS_6, 7: NUMBERS_7, 8: NUMBERS_8, 9: NUMBERS_9, 10: NUMBERS_10, 11: NUMBERS_11, 12: NUMBERS_12 };
+
+  var numTocList = document.getElementById("numbers-toc-list");
+  var numPanel = document.getElementById("numbers-panel");
+  var numCurrent = 1;
+
+  NUMBERS.forEach(function(s){
+    var li = document.createElement("li");
+    var b = document.createElement("button");
+    b.type = "button";
+    b.setAttribute("data-n", s.n);
+    b.setAttribute("aria-current", s.n === 1 ? "true" : "false");
+    b.innerHTML = '<span class="n">' + s.n + '</span>' +
+      '<span class="t">' + esc(s.title) + '<span class="r">' + esc(s.range) + '</span></span>' +
+      '<span class="dot ' + (s.ready ? "dot-ready" : "dot-soon") + '">' + (s.ready ? "Read" : "Soon") + '</span>';
+    b.addEventListener("click", function(){ showNumbersSection(s.n, true); });
+    li.appendChild(b);
+    numTocList.appendChild(li);
+  });
+
+  function numNavHTML(n){
+    return '<div class="panel-nav">' +
+      '<button type="button" id="num-prev-btn"' + (n===1 ? " disabled" : "") + '>← Previous section</button>' +
+      '<button type="button" id="num-next-btn"' + (n===12 ? " disabled" : "") + '>Next section →</button>' +
+      '</div>';
+  }
+  function wireNumNav(n){
+    var prev = document.getElementById("num-prev-btn");
+    var next = document.getElementById("num-next-btn");
+    if (prev) prev.addEventListener("click", function(){ showNumbersSection(n-1, true); });
+    if (next) next.addEventListener("click", function(){ showNumbersSection(n+1, true); });
+  }
+
+  function scrollToNumbersSummary(){
+    var target = numPanel.querySelector("[data-what-happens]") || numPanel;
+    if (!target) return;
+    var offset = 24;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var y = target.getBoundingClientRect().top + window.pageYOffset - offset;
+    window.scrollTo({ top: Math.max(0, y), behavior: reduce ? "auto" : "smooth" });
+  }
+
+  function showNumbersSection(n, scrollAfter){
+    numCurrent = n;
+    var s = NUMBERS[n-1];
+    var buttons = numTocList.querySelectorAll("button");
+    for (var i=0;i<buttons.length;i++){
+      buttons[i].setAttribute("aria-current", String(Number(buttons[i].getAttribute("data-n")) === n));
+    }
+    var html = "";
+    html += '<p class="ref-line">Numbers · Section ' + s.n + ' of 12</p>';
+    html += '<h3>' + esc(s.title) + '</h3>';
+    html += '<p class="chap">' + esc(s.range) + ' · Catholic Public Domain Version</p>';
+    if (s.ready){
+      var content = NUMBERS_SECTIONS[n];
+      html += '<h4 class="what-happens" data-what-happens>What happens</h4>';
+      content.happens.forEach(function(p){ html += '<p class="body">' + esc(p) + '</p>'; });
+      html += '<h4>Key verses</h4><ul class="verses">';
+      content.verses.forEach(function(v){
+        html += '<li><blockquote>“' + esc(v[1]) + '”</blockquote><cite>' + esc(v[0]) + ' · CPDV</cite></li>';
+      });
+      html += '</ul><h4>Themes</h4><ul class="themes">';
+      content.themes.forEach(function(t){ html += '<li>' + esc(t) + '</li>'; });
+      html += '</ul>';
+      html += '<div class="reflect"><p class="rlab">Sit with this</p><p>' + esc(content.reflect) + '</p></div>';
+    } else {
+      html += '<div class="soon-box"><p class="big">This section is mapped — and next in line to be written.</p>' +
+        '<p>“' + esc(s.title) + '” covers ' + esc(s.range) + '. Like every Bible Breakdown section, it will carry a plain-English summary, key verses from the CPDV, the section’s themes, and one reflection question.</p>' +
+        '<p>Sections are written one at a time, in order.</p></div>';
+    }
+    html += numNavHTML(n);
+    numPanel.innerHTML = html;
+    wireNumNav(n);
+    if (scrollAfter){
+      window.requestAnimationFrame(function(){ scrollToNumbersSummary(); });
+    }
+  }
+  showNumbersSection(1);
+
   /* ---------- Books index ---------- */
   var OT = ["Genesis","Exodus","Leviticus","Numbers","Deuteronomy","Joshua","Judges","Ruth","1 Samuel","2 Samuel","1 Kings","2 Kings","1 Chronicles","2 Chronicles","Ezra","Nehemiah","Tobit","Judith","Esther","1 Maccabees","2 Maccabees","Job","Psalms","Proverbs","Ecclesiastes","Song of Songs","Wisdom","Sirach","Isaiah","Jeremiah","Lamentations","Baruch","Ezekiel","Daniel","Hosea","Joel","Amos","Obadiah","Jonah","Micah","Nahum","Habakkuk","Zephaniah","Haggai","Zechariah","Malachi"];
   var NT = ["Matthew","Mark","Luke","John","Acts","Romans","1 Corinthians","2 Corinthians","Galatians","Ephesians","Philippians","Colossians","1 Thessalonians","2 Thessalonians","1 Timothy","2 Timothy","Titus","Philemon","Hebrews","James","1 Peter","2 Peter","1 John","2 John","3 John","Jude","Revelation"];
@@ -1233,7 +1652,8 @@
 
   var LIVE_BOOKS = {
     "Genesis": { href: "#genesis", sections: 15 },
-    "Exodus": { href: "#exodus", sections: 12 }
+    "Exodus": { href: "#exodus", sections: 12 },
+    "Numbers": { href: "#numbers", sections: 12 }
   };
 
   function bookCard(name, idx, testament){
@@ -1242,11 +1662,11 @@
       '<div><div class="bname">' + esc(name) + '</div>' +
       '<div class="bnum">Book ' + idx + ' of ' + (testament === "ot" ? "46 · Old Testament" : "27 · New Testament") + '</div></div>' +
       (live
-        ? '<span class="badge badge-live">Open · ' + live.sections + ' sections</span>' +
+        ? '<span class="badge badge-live">' + (live.badge || ('Open · ' + live.sections + ' sections')) + '</span>' +
           '<span class="book-cta" aria-hidden="true">Read the breakdown →</span>'
         : '<span class="badge badge-soon">Breakdown coming</span>');
     if (live){
-      return '<a class="book is-live" href="' + live.href + '" aria-label="Open the ' + esc(name) + ' breakdown — ' + live.sections + ' sections">' + inner + '</a>';
+      return '<a class="book is-live" href="' + live.href + '" aria-label="Open the ' + esc(name) + ' breakdown — ' + (live.badge || (live.sections + ' sections')) + '">' + inner + '</a>';
     }
     return '<div class="book">' + inner + '</div>';
   }
