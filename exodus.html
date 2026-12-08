@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Exodus — Bible Breakdown</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="wrap back-bar">
+    <a class="back-btn" href="index.html" aria-label="Back to all 73 books"><span class="arr" aria-hidden="true">←</span> All books</a>
+    <a class="back-btn" href="https://christianarmory.org" aria-label="Back to Christian Armory — main site"><span class="arr" aria-hidden="true">←</span> Back to Christian Armory</a>
+  </div>
+
+<main>
+  <section id="exodus" aria-labelledby="ex-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="ex-h">Exodus — the second book</h2>
+        <p>Exodus picks up where Genesis ends: Jacob’s family is in Egypt. Its forty chapters are mapped into twelve sections, from slavery under Pharaoh to the glory filling the tabernacle. All twelve sections are written in full below.</p>
+      </div>
+      <div class="progress-row">
+        <div class="progress-track" role="progressbar" aria-valuenow="12" aria-valuemin="0" aria-valuemax="12" aria-label="Exodus sections written: 12 of 12">
+          <div class="progress-fill" style="width:100%"></div>
+        </div>
+        <span class="progress-label"><strong>12 of 12</strong> sections written</span>
+      </div>
+      <div class="reader">
+        <nav class="toc" aria-label="Exodus sections">
+          <h3>Exodus in 12 sections</h3>
+          <ol id="exodus-toc-list"></ol>
+        </nav>
+        <article class="panel" id="exodus-panel" aria-live="polite"></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+  <div class="wrap"><div class="hero-cta"><a class="btn btn-ghost" href="genesis.html">← Genesis</a><a class="btn btn-ghost" href="numbers.html">Numbers →</a></div></div>
+
+<footer>
+  <div class="wrap">
+    <p class="footer-back"><a class="back-btn" href="index.html" aria-label="Back to all 73 books"><span class="arr" aria-hidden="true">←</span> All books</a> <a class="back-btn" href="https://christianarmory.org" aria-label="Back to Christian Armory — main site"><span class="arr" aria-hidden="true">←</span> Back to Christian Armory</a></p>
+    <p><strong>Bible Breakdown</strong> is a companion project to the <a href="https://christianarmory.org">Christian Armory</a>. All Scripture quotations are from the Catholic Public Domain Version (CPDV).</p>
+    <p class="fine">Genesis (15 sections), Exodus (12 sections), Numbers (12 sections), Deuteronomy (11 sections), Joshua (7 sections), Judges (7 sections), and Ruth (1 section) are complete, and 1 Samuel is being written (5 of 8 sections) — 70 sections written, with 66 books remaining. The remaining books follow the same pattern.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+/* ---------- Exodus reader ---------- */
+  var EXODUS = [
+    { n:1, title:"A People in Slavery — Moses Is Born", range:"Exodus 1–2", ready:true },
+    { n:2, title:"The Burning Bush", range:"Exodus 3–4", ready:true },
+    { n:3, title:"“Let My People Go”", range:"Exodus 5–6", ready:true },
+    { n:4, title:"The Ten Plagues", range:"Exodus 7–10", ready:true },
+    { n:5, title:"The Passover — and the Flight", range:"Exodus 11–13", ready:true },
+    { n:6, title:"The Red Sea", range:"Exodus 14–15", ready:true },
+    { n:7, title:"Manna, Water, and Amalek", range:"Exodus 16–18", ready:true },
+    { n:8, title:"At Sinai — the Ten Words", range:"Exodus 19–20", ready:true },
+    { n:9, title:"The Covenant Laws", range:"Exodus 21–24", ready:true },
+    { n:10, title:"The Tabernacle — Pattern on the Mountain", range:"Exodus 25–31", ready:true },
+    { n:11, title:"The Golden Calf", range:"Exodus 32–34", ready:true },
+    { n:12, title:"The Tabernacle Built — Glory Fills It", range:"Exodus 35–40", ready:true }
+  ];
+
+  var EXODUS_1 = {
+    happens: [
+      "Joseph’s generation dies, and a new king rises in Egypt who never knew Joseph. The sons of Israel have grown so many and so strong that Pharaoh is afraid of them. He sets taskmasters over them and makes them build the store-cities Pithom and Raamses — but the harder he oppresses them, the more they multiply. When forced labour fails, Pharaoh turns to murder: he orders the Hebrew midwives, Shiphrah and Puah, to kill every baby boy at birth. But the midwives fear God more than they fear Pharaoh, and they let the boys live; God blesses them for it. So Pharaoh orders every newborn Hebrew boy thrown into the Nile.",
+      "Into this terror a Levite couple has a son. His mother hides him for three months, then sets him afloat on the river in a little basket sealed with pitch and tar, with his sister watching from a distance. Pharaoh’s own daughter comes down to bathe, finds the basket, and takes pity on the crying baby. The sister quickly offers to fetch a Hebrew woman to nurse him — and the baby’s own mother is hired to nurse her own son. When he is grown, Pharaoh’s daughter adopts him and names him Moses, “because I took him from the water.”",
+      "Grown up, Moses goes out to his brothers and sees an Egyptian beating a Hebrew. He kills the Egyptian and hides the body — but the next day, when he tries to stop two Hebrews fighting, one of them throws it back at him: “Who appointed you as leader and judge over us?” Pharaoh hears of it and wants Moses dead, so Moses flees to Midian. There he defends the seven daughters of Reuel at the well, is welcomed into their home, and marries Zipporah. He names his son Gershom — “I have been a newcomer in a foreign land.”",
+      "Meanwhile Pharaoh dies, and the sons of Israel groan under their slavery and cry out. Their cry rises to God. And God hears it, remembers the covenant he made with Abraham, Isaac, and Jacob, and looks on his people with favour. The rescue is about to begin."
+    ],
+    verses: [
+      ["Exodus 1:7", "the sons of Israel increased, and they multiplied like seedlings. And having been strengthened exceedingly, they filled the land."],
+      ["Exodus 1:12", "And the more they oppressed them, so much more did they multiply and increase."],
+      ["Exodus 1:17", "But the midwives feared God, and so they did not act according to the precept of the king of Egypt, but they kept the males safe."],
+      ["Exodus 2:3", "And when she was no longer able to hide him, she took a small basket woven of bulrushes, and she smeared it with pitch as well as tar. And she placed the little infant inside, and she laid him in the sedges by the bank of the river."],
+      ["Exodus 2:10", "And she adopted him in place of a son, and she called his name Moses, saying, ‘Because I took him from the water.’"],
+      ["Exodus 2:24", "And he heard their groaning, and he also remembered the covenant which he formed with Abraham, Isaac, and Jacob."],
+      ["Exodus 2:25", "And the Lord looked with favor on the sons of Israel, and he knew them."]
+    ],
+    themes: [
+      "God’s blessing cannot be stopped by oppression — the more Pharaoh crushes Israel, the more they multiply.",
+      "The fear of God over the fear of a king: two midwives quietly defy an empire, and God blesses them for it.",
+      "God works through the small and hidden — a mother’s courage, a basket of reeds, a sister watching from the riverbank.",
+      "Moses the deliverer-in-training: he sees his people’s suffering and acts — but on his own terms, with his own hands, and it goes wrong. He must learn to wait for God’s way.",
+      "God remembers his covenant. He hears the groaning of the oppressed, and he knows his people — the rescue begins not with a plan, but with God listening."
+    ],
+    reflect: "When have you seen God work through something small and hidden — a quiet act of courage, a mother’s love — that nobody noticed at the time?"
+  };
+
+  var EXODUS_2 = {
+    happens: [
+      "Forty years have passed since Moses fled Egypt. He is now a shepherd in Midian, tending the flock of his father-in-law Jethro, when he leads the sheep out to Horeb, the mountain of God. There he sees something impossible: a bush on fire, burning — and not burning up. He turns aside to look, and God calls him by name from the middle of the flame: “Moses, Moses.” Moses answers, “Here I am.” God tells him to take off his sandals, because the ground is holy — and then he tells him why he has come. He has seen the suffering of his people in Egypt and heard their cry, and he is sending Moses back to Pharaoh to lead them out to a land flowing with milk and honey.",
+      "Moses is not eager. Who am I, he asks, to go to Pharaoh? God answers with a promise, not a résumé: “I will be with you.” Moses asks what to say when the people ask God’s name, and God gives the name that will echo through the whole Bible: “I AM WHO AM.” Still Moses hesitates — they won’t believe me; I am slow of speech; send someone else. God answers each objection: he gives Moses three signs — a staff that becomes a snake, a hand that turns leprous and is healed, water that turns to blood — and promises, “I will be in your mouth, and I will teach you what you shall say.” When Moses still begs off, God gives him his brother Aaron as spokesman, and the staff of God in his hand. Moses returns to Egypt, meets Aaron on the mountain, and together they gather the elders of Israel. Aaron speaks the words and shows the signs — and the people believe. Hearing that the Lord has visited them and seen their affliction, they bow down and worship."
+    ],
+    verses: [
+      ["Exodus 3:2", "And the Lord appeared to him in a flame of fire from the midst of a bush. And he saw that the bush was burning and was not burnt."],
+      ["Exodus 3:5", "And he said: ‘Lest you should approach here, remove the shoes from your feet. For the place on which you stand is holy ground.’"],
+      ["Exodus 3:7", "And the Lord said to him: ‘I have seen the affliction of my people in Egypt, and I have heard their outcry because of the harshness of those who are over the works.’"],
+      ["Exodus 3:10", "But come, and I will send you to Pharaoh, so that you may lead my people, the sons of Israel, out of Egypt."],
+      ["Exodus 3:14", "God said to Moses, ‘I AM WHO AM.’ He said: ‘Thus shall you say to the sons of Israel: ‘HE WHO IS has sent me to you.’’"],
+      ["Exodus 4:12", "Go on, therefore, and I will be in your mouth. And I will teach you what you shall say."],
+      ["Exodus 4:31", "And the people believed. And they heard that the Lord had visited the sons of Israel, and that he had looked with favor upon their affliction. And falling prostrate, they worshiped."]
+    ],
+    themes: [
+      "God’s holiness: he draws near in fire, yet the ground itself must be honoured — he is close, and he is not casual.",
+      "God hears the cry of the oppressed: Israel’s suffering is not unnoticed; it is the reason God acts.",
+      "The name of God: “I AM WHO AM” — God is, in himself, and he is the same God of Abraham, Isaac, and Jacob.",
+      "Vocation comes to the reluctant: God calls the man who fled, not the man who feels ready.",
+      "God equips whom he calls: the signs and Aaron are given, not earned — the promise “I will be with you” comes first."
+    ],
+    reflect: "Moses gave God five reasons he was the wrong man for the job. What reason do you keep giving — and what would change if you believed, “I will be with you”?"
+  };
+
+  var EXODUS_3 = {
+    happens: [
+      "Moses and Aaron go before Pharaoh for the first time and deliver God’s message: “Release my people, so that they may sacrifice to me in the desert.” Pharaoh answers with contempt — “Who is the Lord, that I should listen to his voice?” — and makes life worse for the slaves. From now on, no straw will be given for making bricks, but the same daily quota must still be met. The Israelites scatter across Egypt to gather straw, the foremen are beaten when they fall short, and they turn on Moses and Aaron: “You have provided him with a sword, in order to kill us.”",
+      "Moses takes the complaint to God: “Lord, why have you afflicted this people? Why have you sent me? ... you have not freed them.” God answers with a promise, not an apology: “Now you will see what I shall do to Pharaoh.” He repeats His name — I am the Lord — the God who made a covenant with Abraham, Isaac, and Jacob, and He lays out what He will do: lead Israel out of the workhouse of Egypt, rescue them from servitude, redeem them with an outstretched arm, take them as His own people, and bring them into the promised land. Moses carries the promise back, but the people cannot hear it — their spirit is crushed and the work is too hard.",
+      "The chapter closes with a family record tracing Moses and Aaron back to Levi, anchoring them in Israel’s story, and with Moses protesting once more: “I am of uncircumcised lips, how will Pharaoh listen to me?”"
+    ],
+    verses: [
+      ["Exodus 5:1", "Thus says the Lord God of Israel: Release my people, so that they may sacrifice to me in the desert."],
+      ["Exodus 5:2", "Who is the Lord, that I should listen to his voice and release Israel? I do not know the Lord, and I will not release Israel."],
+      ["Exodus 5:7–8", "You shall no longer give chaff to the people to form bricks, as before. But they may go and gather straw. And you shall impose upon them the same quota of bricks that they made before."],
+      ["Exodus 5:22–23", "Lord, why have you afflicted this people? Why have you sent me? For from the time that I entered to Pharaoh, so as to speak in your name, he has afflicted your people. And you have not freed them."],
+      ["Exodus 6:1", "Now you will see what I shall do to Pharaoh. For through a strong hand he will release them, and by a mighty hand he will cast them from his land."],
+      ["Exodus 6:6–7", "I am the Lord who will lead you away from the work house of the Egyptians, and rescue you from servitude, and also redeem you with an exalted arm and great judgments. And I will take you to myself as my people, and I will be your God."],
+      ["Exodus 6:9", "And so, Moses explained all these things to the sons of Israel, who did not agree with him, because of their anguish of spirit and very difficult work."]
+    ],
+    themes: [
+      "Obedience can make things worse before they get better — God’s word to Pharaoh is met with heavier oppression, not freedom.",
+      "God’s name and His covenant: He is the Lord who remembers His promise to Abraham, Isaac, and Jacob, and redemption is His work, not Israel’s.",
+      "The weight of suffering: crushed people cannot always hear good news; part of Moses’ job is carrying their groaning to God.",
+      "Honest prayer: Moses complains to God plainly, and God answers with a promise — a model of lament that still trusts."
+    ],
+    reflect: "When obeying God seems to make things worse, what do you say to Him — and what would it mean to trust His promise before you see it kept?"
+  };
+
+  var EXODUS_4 = {
+    happens: [
+      "Moses and Aaron go back to Pharaoh, and Aaron’s staff becomes a serpent before him. Pharaoh’s magicians copy the trick with their own staffs — but Aaron’s staff swallows theirs whole. It changes nothing: Pharaoh’s heart is hard, and he will not listen.",
+      "So the plagues begin, one after another. The Nile turns to blood, and the fish die and the water stinks. Frogs swarm out of the river into houses, beds, and ovens. Gnats rise from the dust. Then flies, and the livestock of Egypt die, and boils break out on man and beast, and hail smashes the crops, and locusts eat whatever the hail left, and a darkness falls so thick it can be felt — three days in which no one can see or move.",
+      "Each time, the same pattern: Pharaoh begs for relief, promises to let Israel go, and the moment the plague lifts, he changes his mind. By the third plague even his magicians give up — “This is the finger of God.” And from the fourth plague on, God draws a line around Goshen: the plagues fall on Egypt but not on Israel.",
+      "Through it all runs the reason God gave at the start: so that Pharaoh, Egypt, and Israel will all know that the Lord is God. The section ends with Pharaoh ordering Moses never to see his face again — and Moses agreeing. Nine plagues have fallen; the last and worst is still to come."
+    ],
+    verses: [
+      ["Exodus 7:3–5", "But I will harden his heart, and I will multiply my signs and wonders in the land of Egypt, and he will not listen to you. And I will send my hand over Egypt, and I will lead my army and my people, the sons of Israel, from the land of Egypt, through very great judgments. And the Egyptians will know that I am the Lord, who has extended my hand over Egypt, and who has led the sons of Israel from their midst."],
+      ["Exodus 7:17", "Therefore, thus says the Lord: In this you will know that I am the Lord. Behold, I will strike, with the staff that is in my hand, the water of the river, and it will be turned into blood."],
+      ["Exodus 8:19", "And the sorcerers said to Pharaoh: ‘This is the finger of God.’ And the heart of Pharaoh was hardened, and he did not listen to them, just as the Lord had instructed."],
+      ["Exodus 9:14–16", "For at this turn, I will send all my plagues upon your heart, and upon your servants, and upon your people. So may you know that there is no one like me in all the earth. For now, extending my hand, I shall strike you and your people with pestilence, and you will perish from the earth. But it was for this reason that I appointed you, so that I may reveal my strength by you, and so that my name may be described throughout all the earth."],
+      ["Exodus 10:2", "and so that you may describe to the ears of your sons and your grandsons how often I opposed the Egyptians and wrought my signs among them, and so that you may know that I am the Lord."]
+    ],
+    themes: [
+      "The Lord against the gods of Egypt: each plague strikes at something Egypt trusted or worshipped — the Nile, the frogs, the sun itself — showing there is no one like the Lord in all the earth.",
+      "The hardening of Pharaoh’s heart: Scripture holds two things together — Pharaoh hardens his own heart again and again, and the Lord hardens it too. The Church reads this as God working through Pharaoh’s own freely chosen stubbornness, not forcing him to sin; a heart that keeps refusing grace grows harder with every refusal.",
+      "God sets his people apart: from the plague of flies onward, Goshen is spared while Egypt suffers — judgment and mercy side by side, and Israel learns that the Lord distinguishes those who are his.",
+      "Signs meant to be remembered: the plagues are not just punishment; they are a story to be told to children and grandchildren, so the next generation will know the Lord."
+    ],
+    reflect: "When has God shown you his power in a way you almost explained away — and what would it look like to remember it instead of forgetting it the moment the pressure lifts?"
+  };
+
+  var EXODUS_5 = {
+    happens: [
+      "Nine plagues have fallen, and Pharaoh still will not let Israel go. So God tells Moses about one last plague — the worst of all. At midnight, the Lord himself will pass through Egypt, and every firstborn in the land will die, from Pharaoh’s heir down to the firstborn of the captive and of the cattle. But Israel will be spared — if they obey.",
+      "God gives them a new ritual, and a new beginning. This month, he says, will be the first month of their year. On the fourteenth day, each household is to take a lamb without blemish, a one-year-old male, slaughter it at evening, and paint its blood on the doorposts and lintel of the house. That night they eat the lamb roasted, with unleavened bread and bitter herbs, dressed for travel — shoes on their feet, staff in hand, eating in haste. For the Lord will pass over the houses marked with blood, and the plague will not touch them. It is the Passover — the Crossing — of the Lord, a night to be remembered and kept forever.",
+      "At midnight it happens exactly as God said. A great cry goes up across Egypt; there is not a house without its dead. Pharaoh calls Moses and Aaron in the night and begs them to go: “Rise up and go forth from among my people, you and the sons of Israel.” The Egyptians urge them out, pressing silver and gold into their hands. After 430 years in Egypt, Israel walks out free — about six hundred thousand men on foot, besides little ones, and a mixed multitude with them. Moses carries Joseph’s bones, keeping the promise made generations before.",
+      "God does not lead them by the short road through Philistine country, where war might send them running back to Egypt. Instead he takes them the long way, by the wilderness toward the Red Sea — and he goes with them himself, ahead of the people by day in a pillar of cloud, and by night in a pillar of fire, so they never lose the way."
+    ],
+    verses: [
+      ["Exodus 11:5", "And every firstborn in the land of the Egyptians shall die, from the firstborn of Pharaoh, who sits on his throne, even to the firstborn of the handmaid, who is at the millstone, and all the firstborn of the beasts of burden."],
+      ["Exodus 12:7", "And they shall take from its blood, and place it on both the door posts and the upper threshold of the houses, in which they will consume it."],
+      ["Exodus 12:13", "But the blood will be for you as a sign in the buildings where you will be. And I will see the blood, and I will pass over you. And the plague will not be with you to destroy, when I strike the land of Egypt."],
+      ["Exodus 12:29", "Then it happened, in the middle of the night: the Lord struck down every firstborn in the land of Egypt, from the firstborn of Pharaoh, who sits on his throne, even to the firstborn of the captive woman who was in prison, and all the firstborn of the cattle."],
+      ["Exodus 12:31", "And Pharaoh, calling Moses and Aaron in the night, said: ‘Rise up and go forth from among my people, you and the sons of Israel. Go, sacrifice to the Lord, just as you say.’"],
+      ["Exodus 12:51", "And on the same day, the Lord led the sons of Israel out of the land of Egypt by their companies."],
+      ["Exodus 13:21", "Now the Lord preceded them to show them the way, by day with a pillar of cloud, and by night with a pillar of fire, so that he might be the leader of their journey at both times."]
+    ],
+    themes: [
+      "God saves through a sign: the blood of the lamb marks his people, and death passes over.",
+      "Obedience is trust: Israel is saved not by strength, but by doing what God said, exactly as he said it.",
+      "The Passover becomes a memory and a feast: God wants his rescue remembered in every generation.",
+      "Freedom is a gift, not an achievement: after 430 years, Israel walks out because God acted.",
+      "God leads his people himself: the pillar of cloud and fire — he does not point the way from a distance; he goes ahead of them."
+    ],
+    reflect: "The Passover lamb’s blood marked the door and saved the household inside. What does it mean to trust that God has marked you — and what would change if you really believed you were already safe in him?"
+  };
+
+  var EXODUS_6 = {
+    happens: [
+      "Freedom lasts about three days. Pharaoh changes his mind — “What did we intend to do, so that we released Israel from serving us?” — and takes six hundred chosen chariots and all the chariots of Egypt after them. Israel is camped by the sea at Pihahiroth, with the desert behind them and the water in front of them, when they look up and see Pharaoh’s army closing in. They are terrified, and they turn on Moses: “Were there no graves in Egypt, that you took us away to die in the desert?” But Moses answers with one of the great sentences of the Bible: do not be afraid, stand firm, and see what the Lord will do — the Lord will fight for you, and you will remain silent. God tells Moses to lift his staff and stretch out his hand over the sea. All night a strong wind drives the water back, and by morning the sea has become dry ground, with walls of water standing on the right and on the left. Israel walks through on dry land. The Egyptians charge in after them — and at first light the waters come crashing back. Not one of Pharaoh’s horsemen or chariots survives. On the far shore, Israel looks back and sees the Egyptians dead on the beach — and the people fear the Lord and believe in him, and in Moses his servant. Then Moses leads them in the first song in the Bible, the Song of the Sea: “The Lord is my strength and my praise, and he has become my salvation.” Miriam takes up her tambourine, and all the women follow her, dancing and singing, “Sing to the Lord, for he has been gloriously magnified.” Three days later the singing stops: the water at Marah is bitter, and the people grumble again. God shows Moses a piece of wood, the water turns sweet, and the Lord promises, “I am the Lord, your healer.” Then they reach Elim, where there are twelve springs of water and seventy palm trees, and they camp there."
+    ],
+    verses: [
+      ["Exodus 14:13", "And Moses said to the people: ‘Do not be afraid. Stand firm and see the great wonders of the Lord, which he will do today. For the Egyptians, whom you now see, will never again be seen, forever."],
+      ["Exodus 14:14", "The Lord will fight on your behalf, and you will remain silent."],
+      ["Exodus 14:21", "And when Moses had extended his hand over the sea, the Lord took it away by an intense burning wind, blowing throughout the night, and he turned it into dry ground. And the water was divided."],
+      ["Exodus 14:22", "And the sons of Israel went in through the midst of the dried sea. For the water was like a wall at their right hand and at their left hand."],
+      ["Exodus 14:30", "And so the Lord freed Israel on that day from the hand of the Egyptians."],
+      ["Exodus 14:31", "And they saw the Egyptians dead on the shore of the sea and the great hand that the Lord had exercised against them. And the people feared the Lord, and they believed in the Lord and in Moses his servant."],
+      ["Exodus 15:2", "The Lord is my strength and my praise, and he has become my salvation. He is my God, and I shall glorify him. He is the God of my father, and I shall exalt him."],
+      ["Exodus 15:11", "Who is like you in strength, O Lord? Who is like you: magnificent in sanctity, terrible and yet praiseworthy, accomplishing miracles?"]
+    ],
+    themes: [
+      "God saves where there is no way out — the sea opens where no road exists, and the way through is one he makes himself.",
+      "“The Lord will fight for you, and you will remain silent” — salvation is God’s work first; Israel’s part is trust, and then walking forward.",
+      "Fear turned to faith: the same people who cried out in terror at the shoreline end the day singing — deliverance produces worship.",
+      "The Song of the Sea is the Bible’s first song, and the Church still sings it at the Easter Vigil: the crossing of the Red Sea foreshadows Baptism (CCC 1221) — the same waters are death to Egypt and life to Israel.",
+      "Freedom is not the end of the journey: three days after the song, the water at Marah is bitter and the grumbling starts again — trust has to be learned one day at a time."
+    ],
+    reflect: "When have you stood between a sea and an army — no way forward, no way back — and what would it mean, in that moment, to stand still and let the Lord fight for you?"
+  };
+
+  var EXODUS_7 = {
+    happens: [
+      "A month after leaving Egypt, the people are hungry — and they start looking back. “If only we had died in Egypt,” they grumble, “when we sat around bowls of meat and ate bread until filled.” God answers the grumbling with generosity, not punishment: every evening quails cover the camp, and every morning a strange white flake lies on the ground like frost. “Manhu?” the people ask — “What is this?” — and so the bread gets its name: manna. Each person gathers only what they need for the day; anyone who hoards finds it rotten with worms by morning. On the sixth day they gather double, because the seventh day is the Sabbath, a day of rest with nothing to collect. A jar of manna is kept as a memorial, and the people eat this bread from heaven for forty years, all the way to the edge of the promised land.",
+      "The journey continues to Rephidim, where there is no water. The people quarrel with Moses — “Give us water!” — and Moses cries out to God. God tells him to strike the rock at Horeb with his staff, and water pours out for the people to drink. The place is named “Temptation,” because there Israel tested the Lord, asking, “Is the Lord with us, or not?”",
+      "Then a new enemy appears: Amalek attacks. While Joshua fights in the valley, Moses stands on the hilltop with the staff of God in his hands. As long as his hands are raised, Israel wins; when they droop, Amalek gains ground. So Aaron and Hur prop his arms up from either side until sunset, and Joshua wins the battle. God tells Moses to write it down as a memorial: Amalek will be wiped out.",
+      "Finally Moses’ father-in-law Jethro arrives, bringing Moses’ wife Zipporah and their two sons, Gershom and Eliezer. Jethro hears everything God has done, blesses the Lord, and offers sacrifice with Aaron and the elders. But the next day he watches Moses sit alone judging every dispute from morning to evening, and he speaks plainly: “This is not good. The task is beyond your strength; you will not be able to bear it alone.” His advice: teach the people God’s ways, then appoint trustworthy, God-fearing men as leaders over thousands, hundreds, fifties, and tens, to judge the small matters while only the hard cases come to Moses. Moses listens — and does exactly that."
+    ],
+    verses: [
+      ["Exodus 16:4", "Behold, I will rain down bread from heaven for you. Let the people go out and collect what is sufficient for each day, so that I may test them, as to whether or not they will walk in my law."],
+      ["Exodus 16:15", "When the sons of Israel had seen it, they said one to another: ‘Manhu?’ which means ‘What is this?’ For they did not know what it was. And Moses said to them: ‘This is the bread that the Lord has given you to eat.’"],
+      ["Exodus 16:35", "Now the sons of Israel ate manna for forty years, until they arrived in a habitable land. With this food they were nourished, even until they touched the borders of the land of Canaan."],
+      ["Exodus 17:6", "Lo, I will stand in that place before you, on the rock of Horeb. And you shall strike the rock, and water will go forth from it, so that the people may drink."],
+      ["Exodus 17:11", "And when Moses lifted up his hands, Israel prevailed. But when he released them a little while, Amalek overcame."],
+      ["Exodus 18:21", "Then provide, from all of the people, men capable and fearing God, in whom there is truth and who hate avarice, and appoint from them tribunes, and leaders of hundreds, and of fifties, and of tens,"]
+    ],
+    themes: [
+      "Daily bread, daily trust. God gives exactly enough for today — hoarding rots, trusting feeds. The manna trains Israel (and us) to live one day at a time in God’s hands. Christians have long seen the manna as a sign pointing forward to the Eucharist, the true bread from heaven (John 6).",
+      "The Sabbath is a gift, not a rule. The double portion on the sixth day means rest is built into God’s provision — He provides so that His people can stop.",
+      "Prayer wins battles. Israel’s victory hangs on Moses’ raised hands, held up by two friends. We are not meant to pray — or to lead — alone.",
+      "Good leadership shares the load. Even Moses cannot carry a whole people by himself. Jethro’s counsel is simple wisdom: teach God’s ways, then trust capable, honest people with real responsibility."
+    ],
+    reflect: "When God gives you just enough for today, do you trust Him for tomorrow — or do you try to stockpile?"
+  };
+
+  var EXODUS_8 = {
+    happens: [
+      "Three months after leaving Egypt, Israel arrives at the foot of Mount Sinai — the mountain where God had first called Moses from the burning bush. God tells Moses to make the people an offer: if they listen to his voice and keep his covenant, they will be his own treasured possession out of all the peoples of the earth, a priestly kingdom and a holy nation. The people answer together, “Everything that the Lord has spoken, we shall do.” Then God tells them to get ready. For two days they wash their clothes and keep their distance from the mountain, with a boundary set around it: no one may touch it, on pain of death. On the third morning the mountain erupts with thunder, lightning, a thick cloud, and the blast of a trumpet growing louder and louder. Smoke rises like from a furnace and the whole mountain shakes.",
+      "Moses leads the people out to meet God at the foot of the mountain, then climbs to the summit, where God speaks. What God speaks is the Ten Words — the Ten Commandments. First, the words about God: no other gods before him, no carved images to worship, do not misuse his name, keep the Sabbath holy. Then the words about our neighbour: honour father and mother, do not murder, do not commit adultery, do not steal, do not give false witness, do not covet.",
+      "The people are terrified by the thunder, the lightning, and the smoking mountain. They stand far off and beg Moses, “Speak to us, and we will listen. Let not the Lord speak to us, lest perhaps we may die.” Moses answers, “Do not be afraid. For God came in order to test you, and so that the dread of him might be with you, and you would not sin.” The people stay at a distance, and Moses goes forward alone into the thick darkness where God is."
+    ],
+    verses: [
+      ["Exodus 19:5–6", "If, therefore, you will hear my voice, and you will keep my covenant, you will be to me a particular possession out of all people. For all the earth is mine. And you will be to me a priestly kingdom and a holy nation."],
+      ["Exodus 19:16", "And now, the third day arrived and the morning dawned. And behold, thunders began to be heard, and also lightning flashed, and a very dense cloud covered the mountain, and the noise of the trumpet resounded vehemently. And the people who were in the camp were fearful."],
+      ["Exodus 20:2–3", "I am the Lord your God, who led you away from the land of Egypt, out of the house of servitude. You shall not have strange gods before me."],
+      ["Exodus 20:8", "Remember that you are to sanctify the day of the Sabbath."],
+      ["Exodus 20:12", "Honor your father and your mother, so that you may have a long life upon the land, which the Lord your God will give to you."],
+      ["Exodus 20:19–20", "‘Speak to us, and we will listen. Let not the Lord speak to us, lest perhaps we may die.’ And Moses said to the people: ‘Do not be afraid. For God came in order to test you, and so that the dread of him might be with you, and you would not sin.’"]
+    ],
+    themes: [
+      "Covenant before commandments: God rescues Israel first, then gives the law. The Ten Words are not the price of freedom — they are the shape of life for a people already free (see Catechism of the Catholic Church 2056–2063).",
+      "God chooses a people: Israel becomes a “priestly kingdom and a holy nation” — set apart not for its own sake, but to show the whole world who God is.",
+      "Holy fear: the thunder, smoke, and trumpet are not theatre. God is near and God is holy, and the people’s trembling is the right response — yet Moses tells them not to be afraid, because God came to keep them from sin, not to destroy them.",
+      "A mediator: the people cannot bear God’s voice directly, so they ask Moses to stand between. He goes into the cloud on their behalf — a pattern that points forward to the one Mediator, Christ."
+    ],
+    reflect: "God gave the Ten Words to a people he had already set free — rescue first, then commandments. What does that order change about how you hear God’s commands in your own life?"
+  };
+
+  var EXODUS_9 = {
+    happens: [
+      "The Ten Words were only the beginning. Now God gives Moses the details — the “judgments” that show what living under the covenant looks like day to day. They cover servants and their freedom, injuries and who pays for them, stolen oxen and damaged fields, and how to treat the people with the least power: the newcomer, the widow, the orphan, the poor man who borrows money. Every seventh year the land itself gets a rest, and three times a year the whole nation comes together for feasts. God also promises to send his Angel ahead of them to guard the road to the land he has prepared.",
+      "Then Moses writes it all down in the Book of the Covenant and reads it aloud. The people answer with one voice: “We will do all the words of the Lord.” Moses builds an altar with twelve pillars — one for each tribe — and seals the covenant with the blood of sacrificed bulls, sprinkling half on the altar and half on the people: “This is the blood of the covenant.” Moses, Aaron, Nadab, Abihu, and seventy elders climb the mountain and eat and drink in God’s presence. Then God calls Moses higher still, to receive the tablets of stone, and Moses stays on the mountain forty days and forty nights."
+    ],
+    verses: [
+      ["Exodus 21:1", "These are the judgments which you shall place before them:"],
+      ["Exodus 21:24–25", "an eye for an eye, a tooth for a tooth, a hand for a hand, a foot for a foot, a scrape for a scrape, a wound for a wound, a bruise for a bruise."],
+      ["Exodus 22:22–23", "You shall not harm a widow or an orphan. If you hurt them, they will cry out to me, and I will hear their cry."],
+      ["Exodus 22:25", "If you lend money to the poor of my people who live among you, you shall not coerce them like a collector, nor oppress them with usury."],
+      ["Exodus 23:9", "You shall not harass a sojourner, for you know the life of a newcomer. For you yourselves also were sojourners in the land of Egypt."],
+      ["Exodus 23:20", "Behold, I will send my Angel, who will go before you, and preserve you on your journey, and lead you into the place that I have prepared."],
+      ["Exodus 24:7", "All that the Lord has spoken, we will do, and we will be obedient."],
+      ["Exodus 24:8", "This is the blood of the covenant, which the Lord has formed with you concerning all these words."],
+      ["Exodus 24:12", "Then the Lord said to Moses: ‘Ascend to me on the mountain, and be there. And I will give to you tablets of stone, and the law and the commandments that I have written. So may you teach them.’"]
+    ],
+    themes: [
+      "The covenant reaches into everyday life: the law governs work, property, money, and neighbours — not just worship.",
+      "“An eye for an eye” is a limit, not a licence: punishment must fit the harm, never exceed it — revenge is capped, not blessed.",
+      "God hears the cry of the vulnerable. The widow, the orphan, the newcomer, and the poor are under his special protection, and how Israel treats them is a test of the covenant.",
+      "The covenant is a relationship, sealed with blood and sealed with a promise — and it points forward to the new covenant sealed in Christ’s blood (cf. Mt 26:28; CCC 613).",
+      "God goes before his people: the Angel on the road is a promise that they do not walk to the promised land alone."
+    ],
+    reflect: "God’s law puts the widow, the orphan, and the newcomer under his own protection. Who are the people with the least power in your life — and what would it look like to stand with them the way God does?"
+  };
+
+  var EXODUS_10 = {
+    happens: [
+      "Moses is still up on Mount Sinai, and God gives him the blueprints for a home. The tabernacle is a portable sanctuary — a tent of worship that will travel with Israel through the desert, because God intends to live in their midst, not watch from a distance. Chapter by chapter, God describes every piece: the ark of the covenant, overlaid with gold, with the mercy seat and two cherubim above it; the table holding the bread of the presence; the golden lampstand with its seven lamps; the curtains of fine linen and the coverings of goat hair and skins; the bronze altar for burnt offerings and the courtyard around it all. Then come the priests: Aaron and his sons get holy vestments made “with glory and elegance,” including a breastplate set with twelve stones, one for each tribe of Israel. God also names the craftsmen — Bezalel of Judah and Oholiab of Dan — and fills them with his Spirit so they can do the work in gold, silver, bronze, stone, and wood. The section closes with the anointing oil, the incense, and the Sabbath: a sign of the covenant, kept from generation to generation."
+    ],
+    verses: [
+      ["Exodus 25:8", "And they shall make a sanctuary for me, and I will live in their midst."],
+      ["Exodus 25:9", "According to exact likeness of the tabernacle, and all of the vessels for its rituals, that I will reveal to you, so shall you make it."],
+      ["Exodus 25:22", "From there, I will warn you and speak to you, above the propitiatory and from the middle of the two Cherubim, which will be over the ark of the testimony, about everything that I will command of the sons of Israel through you."],
+      ["Exodus 25:40", "Observe, and then make it according to the example that was shown to you on the mountain."],
+      ["Exodus 28:2", "And you shall make a holy vestment for Aaron, your brother, with glory and elegance."],
+      ["Exodus 28:29", "And Aaron shall carry the names of the sons of Israel on the breastplate of judgment upon his chest, when he enters into the Sanctuary, as a memorial in the presence of the Lord in eternity."],
+      ["Exodus 29:45", "And I will live in the midst of the sons of Israel, and I will be their God."],
+      ["Exodus 29:46", "And they shall know that I am the Lord their God, who led them away from the land of Egypt, so that I might dwell among them. I am the Lord their God."],
+      ["Exodus 31:3", "and I have filled him with the Spirit of God, with wisdom, and understanding, and knowledge in every craft,"],
+      ["Exodus 31:13", "Speak to the sons of Israel, and you shall say to them: See that you keep my Sabbath. For it is a sign between me and you among your generations, so that you may know that I am the Lord, who sanctifies you."]
+    ],
+    themes: [
+      "God wants to dwell among his people — the tabernacle is a tent because Israel is still on the move, and God travels with them.",
+      "Worship follows God’s pattern, not human invention — everything is made “according to the example that was shown to you on the mountain.”",
+      "Beauty and craft are holy work — the Spirit fills Bezalel with skill for goldsmithing and woodwork; the Church’s tradition of sacred art starts here.",
+      "The priest carries the people before God — Aaron bears the names of the twelve tribes on his breastplate, over his heart.",
+      "The Sabbath is part of the pattern too — rest is a sign of the covenant, not a break from it.",
+      "The tabernacle points forward: the ark, the mercy seat, and the bread of the presence foreshadow Christ and the Eucharist, as the Church has always read them."
+    ],
+    reflect: "God gave Moses a pattern on the mountain — down to the last curtain ring. What does it say about God that he cares about the details of how we worship him?"
+  };
+
+  var EXODUS_11 = {
+    happens: [
+      "Moses has been up on Mount Sinai for forty days, receiving God’s instructions, and down below the people grow restless. “We don’t know what has happened to Moses,” they tell Aaron. “Make us gods to go before us.” Aaron collects their gold earrings, melts them down, and fashions a golden calf. The people bow to it and cry, “These are your gods, O Israel, who brought you out of Egypt” — and settle in to eat, drink, and celebrate.",
+      "God tells Moses what is happening and says He will destroy the people and start over with Moses alone. But Moses pleads for them. He reminds God of His promises to Abraham, Isaac, and Israel, and of what the Egyptians would say if Israel were wiped out in the wilderness. And God relents.",
+      "Moses comes down the mountain carrying the two stone tablets, written by the finger of God. When he sees the calf and the dancing, he smashes the tablets at the foot of the mountain, grinds the calf to dust, and scatters it on the water. The Levites rally to the Lord’s side, and the day ends in grief — about twenty-three thousand men die. The next day Moses climbs back up to plead for the people once more, offering even himself: “Either forgive them, or delete me from your book.”",
+      "God renews the covenant. Moses cuts two new stone tablets, climbs Sinai again, and asks the boldest thing yet: “Show me your glory.” God answers that no one can see His face and live — but He will pass before Moses and proclaim His name. And the name God proclaims is mercy: “The Lord God, merciful and lenient, patient and full of compassion.” When Moses comes back down, his face is shining from having spoken with God, and he doesn’t even know it. From then on he wears a veil when he speaks to the people."
+    ],
+    verses: [
+      ["Exodus 32:4", "And when he had received them, he formed these by the work of a casting furnace, and he made from these a molten calf. And they said: ‘These are your gods, O Israel, who led you away from the land of Egypt.’"],
+      ["Exodus 32:14", "And the Lord was appeased from doing the evil which he had spoken against his people."],
+      ["Exodus 32:19", "And when he had approached to the camp, he saw the calf and the dances. And being very angry, he threw down the tablets from his hand, and he broke them at the base of the mountain."],
+      ["Exodus 33:11", "But the Lord spoke to Moses face to face, just as a man is used to speaking to his friend."],
+      ["Exodus 34:6–7", "The Ruler, the Lord God, merciful and lenient, patient and full of compassion and also truthful, who preserves mercy a thousand fold, who takes away iniquity, and wickedness, and also sin."],
+      ["Exodus 34:29", "And when Moses descended from Mount Sinai, he held the two tablets of the testimony, and he did not know that his face was radiant from the sharing of words with the Lord."]
+    ],
+    themes: [
+      "Impatience makes idols: when God seems slow, we reach for a god we can see, hold, and control — and call it the God who saved us.",
+      "Intercession: Moses stands between God’s justice and the people, pleading on the strength of God’s own promises.",
+      "Mercy after betrayal: Israel breaks the covenant almost before the ink is dry, yet God renews it — His name is mercy, patience, and compassion.",
+      "Glory transforms: time spent face to face with God leaves its mark — Moses’ shining face shows that meeting God changes us, even when we don’t notice it ourselves."
+    ],
+    reflect: "When God seems slow to answer, what “golden calf” am I tempted to make for myself — and who could I ask to pray for me the way Moses prayed for Israel?"
+  };
+
+  var EXODUS_12 = {
+    happens: [
+      "Moses comes down from the mountain with the new tablets, and this time the people listen with their hands as well as their ears. He tells them what God has asked for — gold, silver, bronze, blue and purple yarn, fine linen, goat hair, skins, acacia wood, oil and spices — and everyone who is willing brings it. Men and women come with earrings and brooches, with spun yarn and woven cloth. They give so freely that the craftsmen have to tell Moses the gifts are more than enough, and Moses sends word through the camp: stop bringing things.",
+      "Leading the work are two men God has named: Bezalel of Judah and Oholiab of Dan, filled with the Spirit of God for wisdom, understanding, knowledge, and every craft. Under them, chapter after chapter, the tabernacle takes shape exactly as God showed Moses on the mountain — the ark and its mercy seat, the table, the lampstand, the altars of incense and burnt offering, the basin, the tent with its coverings, the courtyard, and Aaron’s holy garments of blue, purple, scarlet, and gold. Again and again the text repeats the same line: they did it just as the Lord had commanded Moses.",
+      "Then, on the first day of the first month of the second year, Moses raises the tabernacle and sets everything in its place — the ark behind the veil, the table and lampstand, the altars, the basin, the courtyard. He anoints it all with oil. And the cloud covers the tent, and the glory of the Lord fills the tabernacle so completely that even Moses cannot go in. From that day on, the cloud rests over it by day and fire by night, in the sight of all Israel. When the cloud lifts, they set out; when it stays, they stay. The book that began with a people enslaved in Egypt ends with God living in the middle of them, leading every step of the way home."
+    ],
+    verses: [
+      ["Exodus 35:5", "Separate from among you the first-fruits to the Lord. Let all who are willing and have a ready soul offer these to the Lord: gold, and silver, and brass,"],
+      ["Exodus 35:29", "All the men and women offered donations with a devout mind, so that the works might be done which the Lord had ordered by the hand of Moses. All the sons of Israel dedicated voluntary offerings to the Lord."],
+      ["Exodus 35:31", "and he has filled him with the Spirit of God, with wisdom, and understanding, and knowledge, and all teaching,"],
+      ["Exodus 36:6", "Therefore, Moses ordered this to be recited, with a voice of proclamation: ‘Let neither man nor woman offer anything further for the work of the Sanctuary.’ And so they ceased from offering gifts,"],
+      ["Exodus 36:7", "because what was offered was sufficient and was more than an abundance."],
+      ["Exodus 39:43", "After this, when Moses saw that everything was completed, he blessed them."],
+      ["Exodus 40:32", "the cloud covered the tabernacle of the testimony, and the glory of the Lord filled it."],
+      ["Exodus 40:36", "Certainly, the cloud of the Lord lay over the tabernacle by day, and the fire by night, being seen by all the people of Israel throughout all their resting places."]
+    ],
+    themes: [
+      "Willing generosity: God asks for gifts from ready hearts, not forced ones — and the people give so much that Moses has to tell them to stop.",
+      "God gives the skill: Bezalel is filled with the Spirit of God to do beautiful work with his hands — craftsmanship is a holy calling, not just a trade.",
+      "Obedience in the details: “just as the Lord had instructed Moses” runs through the whole building — true worship takes the shape God gives it.",
+      "God dwells with his people: the glory fills the tabernacle — the God who brought Israel out of Egypt now lives in their midst.",
+      "Guided every step: cloud by day, fire by night — Israel never has to guess when to move or when to stay; God’s presence sets the pace."
+    ],
+    reflect: "Exodus ends with God living right in the middle of his people, guiding them day by day. Where in your own life do you need to watch for the cloud — to move when God moves, and to stay put when he stays?"
+  };
+
+  var EXODUS_SECTIONS = { 1: EXODUS_1, 2: EXODUS_2, 3: EXODUS_3, 4: EXODUS_4, 5: EXODUS_5, 6: EXODUS_6, 7: EXODUS_7, 8: EXODUS_8, 9: EXODUS_9, 10: EXODUS_10, 11: EXODUS_11, 12: EXODUS_12 };
+
+  var exTocList = document.getElementById("exodus-toc-list");
+  var exPanel = document.getElementById("exodus-panel");
+  var exCurrent = 1;
+
+  EXODUS.forEach(function(s){
+    var li = document.createElement("li");
+    var b = document.createElement("button");
+    b.type = "button";
+    b.setAttribute("data-n", s.n);
+    b.setAttribute("aria-current", s.n === 1 ? "true" : "false");
+    b.innerHTML = '<span class="n">' + s.n + '</span>' +
+      '<span class="t">' + esc(s.title) + '<span class="r">' + esc(s.range) + '</span></span>' +
+      '<span class="dot ' + (s.ready ? "dot-ready" : "dot-soon") + '">' + (s.ready ? "Read" : "Soon") + '</span>';
+    b.addEventListener("click", function(){ showExodusSection(s.n, true); });
+    li.appendChild(b);
+    exTocList.appendChild(li);
+  });
+
+  function exNavHTML(n){
+    return '<div class="panel-nav">' +
+      '<button type="button" id="ex-prev-btn"' + (n===1 ? " disabled" : "") + '>← Previous section</button>' +
+      '<button type="button" id="ex-next-btn"' + (n===12 ? " disabled" : "") + '>Next section →</button>' +
+      '</div>';
+  }
+  function wireExNav(n){
+    var prev = document.getElementById("ex-prev-btn");
+    var next = document.getElementById("ex-next-btn");
+    if (prev) prev.addEventListener("click", function(){ showExodusSection(n-1, true); });
+    if (next) next.addEventListener("click", function(){ showExodusSection(n+1, true); });
+  }
+
+  function scrollToExodusSummary(){
+    var target = exPanel.querySelector("[data-what-happens]") || exPanel;
+    if (!target) return;
+    var offset = 24;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var y = target.getBoundingClientRect().top + window.pageYOffset - offset;
+    window.scrollTo({ top: Math.max(0, y), behavior: reduce ? "auto" : "smooth" });
+  }
+
+  function showExodusSection(n, scrollAfter){
+    exCurrent = n;
+    var s = EXODUS[n-1];
+    var buttons = exTocList.querySelectorAll("button");
+    for (var i=0;i<buttons.length;i++){
+      buttons[i].setAttribute("aria-current", String(Number(buttons[i].getAttribute("data-n")) === n));
+    }
+    var html = "";
+    html += '<p class="ref-line">Exodus · Section ' + s.n + ' of 12</p>';
+    html += '<h3>' + esc(s.title) + '</h3>';
+    html += '<p class="chap">' + esc(s.range) + ' · Catholic Public Domain Version</p>';
+    if (s.ready){
+      var content = EXODUS_SECTIONS[n];
+      html += '<h4 class="what-happens" data-what-happens>What happens</h4>';
+      content.happens.forEach(function(p){ html += '<p class="body">' + esc(p) + '</p>'; });
+      html += '<h4>Key verses</h4><ul class="verses">';
+      content.verses.forEach(function(v){
+        html += '<li><blockquote>“' + esc(v[1]) + '”</blockquote><cite>' + esc(v[0]) + ' · CPDV</cite></li>';
+      });
+      html += '</ul><h4>Themes</h4><ul class="themes">';
+      content.themes.forEach(function(t){ html += '<li>' + esc(t) + '</li>'; });
+      html += '</ul>';
+      html += '<div class="reflect"><p class="rlab">Sit with this</p><p>' + esc(content.reflect) + '</p></div>';
+    } else {
+      html += '<div class="soon-box"><p class="big">This section is mapped — and next in line to be written.</p>' +
+        '<p>“' + esc(s.title) + '” covers ' + esc(s.range) + '. Like every Bible Breakdown section, it will carry a plain-English summary, key verses from the CPDV, the section’s themes, and one reflection question.</p>' +
+        '<p>Sections are written one at a time, in order.</p></div>';
+    }
+    html += exNavHTML(n);
+    exPanel.innerHTML = html;
+    wireExNav(n);
+    if (scrollAfter){
+      window.requestAnimationFrame(function(){ scrollToExodusSummary(); });
+    }
+  }
+  showExodusSection(1);
+})();
+</script>
+</body>
+</html>
