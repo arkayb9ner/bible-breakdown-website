@@ -23,6 +23,7 @@
       <div class="sec-head">
         <h2 id="first-samuel-h">1 Samuel — being written</h2>
         <p>1 Samuel tells how Israel moves from the time of the judges to the time of kings. It begins with a childless woman's prayer and a boy who learns to listen to God, and it ends with the death of Saul, Israel's first king. Between those points Samuel anoints Saul, Saul fails, and a young shepherd named David rises — quietly at first, then in full view of the nation. Through it all the question is the same: will God's people listen to His voice, and will their leaders?</p>
+        <p class="period-tag">Timeline periods: Conquest and Judges, then Royal Kingdom · Covenants: Moses, then David</p>
       </div>
       <div class="progress-row">
         <div class="progress-track" role="progressbar" aria-valuenow="5" aria-valuemin="0" aria-valuemax="8" aria-label="1 Samuel sections written: 5 of 8">
@@ -88,7 +89,8 @@
       "Corrupt worship judged: Eli's sons treat sacrifice as a chance to feed themselves, and Eli honours his sons more than God. God promises a faithful priest who will walk before His Christ — a promise that points beyond Samuel to Christ Himself, the faithful Priest and Anointed King.",
       "Learning to listen: Samuel does not yet know the Lord, and even Eli is slow to recognize His voice. Vocation begins with listening — \"Speak, Lord, for your servant is listening\" — and with telling the hard truth faithfully, even to the man who raised you."
     ],
-    reflect: "Hannah poured out her soul in silent prayer and then gave back the very gift she had begged for. What are you asking God for right now — and are you willing to hold His answer with open hands?"
+    reflect: "Hannah poured out her soul in silent prayer and then gave back the very gift she had begged for. What are you asking God for right now — and are you willing to hold His answer with open hands?",
+    prayer: "Lord, you heard Hannah’s silent tears and lift up the lowly. Teach us to hold your answers with open hands, and to say with Samuel, ‘Speak, Lord, your servant is listening.’ Amen."
   };
 
   var FIRST_SAMUEL_2 = {
@@ -112,7 +114,8 @@
       "Repentance comes before rescue. At Mizpah the order is reversed from chapter 4: first the idols are put away, then confession and fasting, then Samuel's intercession — and only then the thunder and the victory.",
       "Two names mark the section: Ichabod, \"the glory has been taken away,\" and Ebenezer, the Stone of Assistance. Israel learns to remember both its loss and the help God gave."
     ],
-    reflect: "Is there something I am holding onto — a \"strange god\" of my own — while asking God to rescue me, and what would returning to him with my whole heart look like this week?"
+    reflect: "Is there something I am holding onto — a \"strange god\" of my own — while asking God to rescue me, and what would returning to him with my whole heart look like this week?",
+    prayer: "Lord, you cannot be used as a charm, and you vindicate yourself. Teach us to put away our strange gods first, and remember both our loss and your help. Amen."
   };
 
 
@@ -136,7 +139,8 @@
       "Chosen while looking for donkeys: Saul is anointed in secret, confirmed by signs, changed by the Spirit — and still found hiding when his name is called. God's choice and human smallness sit side by side.",
       "Mercy after a wrong choice: Samuel does not wash his hands of the people. He promises to keep praying for them, and God's faithfulness rests on his own great name, not on Israel having chosen well."
     ],
-    reflect: "Israel asked for a king because they wanted to be like the nations around them — where in your own life does the wish to be like everyone else quietly push God out of the place that is his?"
+    reflect: "Israel asked for a king because they wanted to be like the nations around them — where in your own life does the wish to be like everyone else quietly push God out of the place that is his?",
+    prayer: "Lord, forgive us for wanting to be like everyone else when you yourself are our King. Thank you for your mercy that keeps praying for us even after a wrong choice. Amen."
   };
 
 
@@ -159,7 +163,8 @@
       "Faith in small numbers: Jonathan's trust that God saves \"by many, or by few\" stands in sharp contrast to his father's fear of losing the crowd.",
       "A kingdom torn away: Saul keeps the throne for years, but the verdict is already spoken, and the man after God's own heart is coming."
     ],
-    reflect: "Where in your life are you offering God a \"sacrifice\" — extra prayers, good works, religious activity — as a substitute for simply obeying something He has already made clear?"
+    reflect: "Where in your life are you offering God a \"sacrifice\" — extra prayers, good works, religious activity — as a substitute for simply obeying something He has already made clear?",
+    prayer: "Lord, you desire obedience over sacrifice and a listening heart over excuses. Keep us from partial obedience dressed up as faithfulness. Amen."
   };
 
   var FIRST_SAMUEL_5 = {
@@ -184,7 +189,8 @@
       "The Lord does not save by sword or spear: the victory over Goliath is deliberately unequal, so that all the earth may know that God is with Israel. Strength is not what saves.",
       "Friendship and envy: Jonathan, the king's son and heir, loves David and gives him his own garments and weapons, while Saul, who has the throne, can only see a rival. The same David is met with generosity by one and jealousy by the other."
     ],
-    reflect: "David trusted God against Goliath because he remembered what God had already done for him as a shepherd — where has God already helped you in small, hidden ways, and how might remembering that give you courage for the larger battle in front of you now?"
+    reflect: "David trusted God against Goliath because he remembered what God had already done for him as a shepherd — where has God already helped you in small, hidden ways, and how might remembering that give you courage for the larger battle in front of you now?",
+    prayer: "Lord, you look at the heart and chose the overlooked shepherd. Teach us to remember your small, hidden help, and to trust that you do not save by sword or spear. Amen."
   };
 
   var FIRST_SAMUEL_SECTIONS = { 1: FIRST_SAMUEL_1, 2: FIRST_SAMUEL_2, 3: FIRST_SAMUEL_3, 4: FIRST_SAMUEL_4, 5: FIRST_SAMUEL_5 };
@@ -252,9 +258,10 @@
       content.themes.forEach(function(t){ html += '<li>' + esc(t) + '</li>'; });
       html += '</ul>';
       html += '<div class="reflect"><p class="rlab">Sit with this</p><p>' + esc(content.reflect) + '</p></div>';
+      html += '<div class="pray"><p class="plab">Pray</p><p>' + esc(content.prayer) + '</p></div>';
     } else {
       html += '<div class="soon-box"><p class="big">This section is mapped — and next in line to be written.</p>' +
-        '<p>“' + esc(s.title) + '” covers ' + esc(s.range) + '. Like every Bible Breakdown section, it will carry a plain-English summary, key verses from the CPDV, the section’s themes, and one reflection question.</p>' +
+        '<p>“' + esc(s.title) + '” covers ' + esc(s.range) + '. Like every Bible Breakdown section, it will carry a plain-English summary, key verses from the CPDV, the section’s themes, one reflection question, and a short closing prayer.</p>' +
         '<p>Sections are written one at a time, in order.</p></div>';
     }
     html += firstSamuelNavHTML(n);

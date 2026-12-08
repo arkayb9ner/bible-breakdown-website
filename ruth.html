@@ -23,6 +23,7 @@
       <div class="sec-head">
         <h2 id="ruth-h">Ruth — complete</h2>
         <p>Set in the days of the judges, Ruth is a short, quiet story of loyalty and redemption — a Moabite widow who clings to her mother-in-law Naomi, and through her faithfulness becomes an ancestor of King David. Its four chapters are written in full below as a single section.</p>
+        <p class="period-tag">Timeline period: Conquest and Judges · Under the Mosaic covenant</p>
       </div>
       <div class="progress-row">
         <div class="progress-track" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="1" aria-label="Ruth sections written: 1 of 1">
@@ -80,7 +81,8 @@
       "Redemption: Boaz the kinsman-redeemer buys back what was lost and restores the family name — a small picture of the greater redemption to come.",
       "The outsider welcomed in: a Moabite widow, from a people long at odds with Israel, is folded into God's people and into the line of David."
     ],
-    reflect: "Ruth's loyalty and Boaz's kindness were both costly, ordinary acts — where in your life might God be working quietly through a small act of loyalty or kindness like theirs?"
+    reflect: "Ruth's loyalty and Boaz's kindness were both costly, ordinary acts — where in your life might God be working quietly through a small act of loyalty or kindness like theirs?",
+    prayer: "Lord, you work quietly through loyalty, harvests, and ordinary kindness. Teach us Ruth’s costly faithfulness, and redeem what looks lost in our lives. Amen."
   };
 
   var RUTH_SECTIONS = { 1: RUTH_1 };
@@ -147,6 +149,7 @@
     content.themes.forEach(function(t){ html += '<li>' + esc(t) + '</li>'; });
     html += '</ul>';
     html += '<div class="reflect"><p class="rlab">Sit with this</p><p>' + esc(content.reflect) + '</p></div>';
+    html += '<div class="pray"><p class="plab">Pray</p><p>' + esc(content.prayer) + '</p></div>';
     html += ruthNavHTML(n);
     ruthPanel.innerHTML = html;
     wireRuthNav(n);
