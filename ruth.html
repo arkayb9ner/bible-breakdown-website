@@ -57,6 +57,24 @@
   "use strict";
 
   function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+
+  function deeperHTML(content){
+    var d = content && content.deeper;
+    if (!d || !d.catechism || !d.catechism.length) return "";
+    var h = '<div class="deeper"><p class="dlab">Go deeper</p><ul class="deeper-list">';
+    d.catechism.forEach(function(c){
+      h += '<li><a href="https://christianarmory.org/#catechism"><strong>' + esc(c.ref) + '</strong> — ' + esc(c.note) + '</a></li>';
+    });
+    h += '</ul>';
+    if (d.armory && d.armory.length){
+      h += '<p class="deeper-armory-label">On the Christian Armory:</p><ul class="deeper-list">';
+      d.armory.forEach(function(a){
+        h += '<li><a href="https://christianarmory.org/#answer-' + esc(a.slug) + '">' + esc(a.title) + '</a></li>';
+      });
+      h += '</ul>';
+    }
+    return h + '</div>';
+  }
 /* ---------- Ruth reader ---------- */
   var RUTH = [
     { n:1, title:"Loyalty and Redemption", range:"Ruth 1–4", ready:true }
@@ -82,7 +100,8 @@
       "The outsider welcomed in: a Moabite widow, from a people long at odds with Israel, is folded into God's people and into the line of David."
     ],
     reflect: "Ruth's loyalty and Boaz's kindness were both costly, ordinary acts — where in your life might God be working quietly through a small act of loyalty or kindness like theirs?",
-    prayer: "Lord, you work quietly through loyalty, harvests, and ordinary kindness. Teach us Ruth’s costly faithfulness, and redeem what looks lost in our lives. Amen."
+    prayer: "Lord, you work quietly through loyalty, harvests, and ordinary kindness. Teach us Ruth’s costly faithfulness, and redeem what looks lost in our lives. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2443–2449", note: "Love of the poor" }, { ref: "CCC 1601–1666", note: "Marriage" }, { ref: "CCC 302–314", note: "God’s providence" }], armory: [] }
   };
 
   var RUTH_SECTIONS = { 1: RUTH_1 };
@@ -150,6 +169,7 @@
     html += '</ul>';
     html += '<div class="reflect"><p class="rlab">Sit with this</p><p>' + esc(content.reflect) + '</p></div>';
     html += '<div class="pray"><p class="plab">Pray</p><p>' + esc(content.prayer) + '</p></div>';
+    html += deeperHTML(content);
     html += ruthNavHTML(n);
     ruthPanel.innerHTML = html;
     wireRuthNav(n);

@@ -57,6 +57,24 @@
   "use strict";
 
   function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+
+  function deeperHTML(content){
+    var d = content && content.deeper;
+    if (!d || !d.catechism || !d.catechism.length) return "";
+    var h = '<div class="deeper"><p class="dlab">Go deeper</p><ul class="deeper-list">';
+    d.catechism.forEach(function(c){
+      h += '<li><a href="https://christianarmory.org/#catechism"><strong>' + esc(c.ref) + '</strong> — ' + esc(c.note) + '</a></li>';
+    });
+    h += '</ul>';
+    if (d.armory && d.armory.length){
+      h += '<p class="deeper-armory-label">On the Christian Armory:</p><ul class="deeper-list">';
+      d.armory.forEach(function(a){
+        h += '<li><a href="https://christianarmory.org/#answer-' + esc(a.slug) + '">' + esc(a.title) + '</a></li>';
+      });
+      h += '</ul>';
+    }
+    return h + '</div>';
+  }
 /* ---------- 1 Samuel reader ---------- */
   var FIRST_SAMUEL = [
     { n:1, title:"Hannah and Samuel", range:"1 Samuel 1–3", ready:true },
@@ -90,7 +108,8 @@
       "Learning to listen: Samuel does not yet know the Lord, and even Eli is slow to recognize His voice. Vocation begins with listening — \"Speak, Lord, for your servant is listening\" — and with telling the hard truth faithfully, even to the man who raised you."
     ],
     reflect: "Hannah poured out her soul in silent prayer and then gave back the very gift she had begged for. What are you asking God for right now — and are you willing to hold His answer with open hands?",
-    prayer: "Lord, you heard Hannah’s silent tears and lift up the lowly. Teach us to hold your answers with open hands, and to say with Samuel, ‘Speak, Lord, your servant is listening.’ Amen."
+    prayer: "Lord, you heard Hannah’s silent tears and lift up the lowly. Teach us to hold your answers with open hands, and to say with Samuel, ‘Speak, Lord, your servant is listening.’ Amen.",
+    deeper: { catechism: [{ ref: "CCC 2629–2633", note: "Prayer of petition" }, { ref: "CCC 2570–2584", note: "Prayer in the Old Testament" }], armory: [{ slug: "prayer-doesnt-work", title: "Prayer doesn’t work" }, { slug: "priesthood-of-all-believers", title: "The priesthood of all believers" }] }
   };
 
   var FIRST_SAMUEL_2 = {
@@ -115,7 +134,8 @@
       "Two names mark the section: Ichabod, \"the glory has been taken away,\" and Ebenezer, the Stone of Assistance. Israel learns to remember both its loss and the help God gave."
     ],
     reflect: "Is there something I am holding onto — a \"strange god\" of my own — while asking God to rescue me, and what would returning to him with my whole heart look like this week?",
-    prayer: "Lord, you cannot be used as a charm, and you vindicate yourself. Teach us to put away our strange gods first, and remember both our loss and your help. Amen."
+    prayer: "Lord, you cannot be used as a charm, and you vindicate yourself. Teach us to put away our strange gods first, and remember both our loss and your help. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2112–2114", note: "Idolatry" }, { ref: "CCC 2129–2132", note: "Sacred images" }], armory: [{ slug: "statues-icons-relics", title: "Statues, icons, and relics: idolatry?" }, { slug: "ancient-gods-demons", title: "Ancient gods and demons" }] }
   };
 
 
@@ -140,7 +160,8 @@
       "Mercy after a wrong choice: Samuel does not wash his hands of the people. He promises to keep praying for them, and God's faithfulness rests on his own great name, not on Israel having chosen well."
     ],
     reflect: "Israel asked for a king because they wanted to be like the nations around them — where in your own life does the wish to be like everyone else quietly push God out of the place that is his?",
-    prayer: "Lord, forgive us for wanting to be like everyone else when you yourself are our King. Thank you for your mercy that keeps praying for us even after a wrong choice. Amen."
+    prayer: "Lord, forgive us for wanting to be like everyone else when you yourself are our King. Thank you for your mercy that keeps praying for us even after a wrong choice. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2083–2094", note: "The first commandment: love God above all" }, { ref: "CCC 1730–1748", note: "Human freedom" }], armory: [] }
   };
 
 
@@ -164,7 +185,8 @@
       "A kingdom torn away: Saul keeps the throne for years, but the verdict is already spoken, and the man after God's own heart is coming."
     ],
     reflect: "Where in your life are you offering God a \"sacrifice\" — extra prayers, good works, religious activity — as a substitute for simply obeying something He has already made clear?",
-    prayer: "Lord, you desire obedience over sacrifice and a listening heart over excuses. Keep us from partial obedience dressed up as faithfulness. Amen."
+    prayer: "Lord, you desire obedience over sacrifice and a listening heart over excuses. Keep us from partial obedience dressed up as faithfulness. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2302–2317", note: "War and peace" }, { ref: "CCC 1846–1851", note: "Sin" }], armory: [] }
   };
 
   var FIRST_SAMUEL_5 = {
@@ -190,7 +212,8 @@
       "Friendship and envy: Jonathan, the king's son and heir, loves David and gives him his own garments and weapons, while Saul, who has the throne, can only see a rival. The same David is met with generosity by one and jealousy by the other."
     ],
     reflect: "David trusted God against Goliath because he remembered what God had already done for him as a shepherd — where has God already helped you in small, hidden ways, and how might remembering that give you courage for the larger battle in front of you now?",
-    prayer: "Lord, you look at the heart and chose the overlooked shepherd. Teach us to remember your small, hidden help, and to trust that you do not save by sword or spear. Amen."
+    prayer: "Lord, you look at the heart and chose the overlooked shepherd. Teach us to remember your small, hidden help, and to trust that you do not save by sword or spear. Amen.",
+    deeper: { catechism: [{ ref: "CCC 302–314", note: "God’s providence" }, { ref: "CCC 1808", note: "Fortitude" }], armory: [] }
   };
 
   var FIRST_SAMUEL_SECTIONS = { 1: FIRST_SAMUEL_1, 2: FIRST_SAMUEL_2, 3: FIRST_SAMUEL_3, 4: FIRST_SAMUEL_4, 5: FIRST_SAMUEL_5 };
@@ -259,6 +282,7 @@
       html += '</ul>';
       html += '<div class="reflect"><p class="rlab">Sit with this</p><p>' + esc(content.reflect) + '</p></div>';
       html += '<div class="pray"><p class="plab">Pray</p><p>' + esc(content.prayer) + '</p></div>';
+      html += deeperHTML(content);
     } else {
       html += '<div class="soon-box"><p class="big">This section is mapped — and next in line to be written.</p>' +
         '<p>“' + esc(s.title) + '” covers ' + esc(s.range) + '. Like every Bible Breakdown section, it will carry a plain-English summary, key verses from the CPDV, the section’s themes, one reflection question, and a short closing prayer.</p>' +

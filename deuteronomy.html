@@ -57,6 +57,24 @@
   "use strict";
 
   function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+
+  function deeperHTML(content){
+    var d = content && content.deeper;
+    if (!d || !d.catechism || !d.catechism.length) return "";
+    var h = '<div class="deeper"><p class="dlab">Go deeper</p><ul class="deeper-list">';
+    d.catechism.forEach(function(c){
+      h += '<li><a href="https://christianarmory.org/#catechism"><strong>' + esc(c.ref) + '</strong> — ' + esc(c.note) + '</a></li>';
+    });
+    h += '</ul>';
+    if (d.armory && d.armory.length){
+      h += '<p class="deeper-armory-label">On the Christian Armory:</p><ul class="deeper-list">';
+      d.armory.forEach(function(a){
+        h += '<li><a href="https://christianarmory.org/#answer-' + esc(a.slug) + '">' + esc(a.title) + '</a></li>';
+      });
+      h += '</ul>';
+    }
+    return h + '</div>';
+  }
 /* ---------- Deuteronomy reader ---------- */
   var DEUTERONOMY = [
     { n:1, title:"Moses Looks Back", range:"Deuteronomy 1–3", ready:true },
@@ -90,7 +108,8 @@
       "Moses accepts his limit — he will see the land but not enter; Joshua will lead"
     ],
     reflect: "Moses tells the new generation the whole story — the failures as well as the victories. What story from your past do you need to remember honestly before your next step?",
-    prayer: "Lord, you carried your people through the wilderness like a father carries his son. Teach us to remember our story honestly, and to accept our limits while trusting your promise. Amen."
+    prayer: "Lord, you carried your people through the wilderness like a father carries his son. Teach us to remember our story honestly, and to accept our limits while trusting your promise. Amen.",
+    deeper: { catechism: [{ ref: "CCC 56–64", note: "God’s covenants with His people" }, { ref: "CCC 302–314", note: "God’s providence" }], armory: [] }
   };
 
 
@@ -120,7 +139,8 @@
       "Mercy after failure: even scattered among the nations, Israel can seek God with all its heart and find him, for he does not forget his covenant."
     ],
     reflect: "When life is comfortable and you have eaten and are satisfied, what helps you remember the Lord who led you out — and how could his words be on your heart and in your home, morning and night, this week?",
-    prayer: "Lord our God, you alone are God. Put your words on our hearts and in our homes, morning and night, and keep us from forgetting you when we are satisfied. Amen."
+    prayer: "Lord our God, you alone are God. Put your words on our hearts and in our homes, morning and night, and keep us from forgetting you when we are satisfied. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2083–2094", note: "The first commandment: love God above all" }, { ref: "CCC 2052–2082", note: "The Ten Commandments" }], armory: [] }
   };
 
   var DEUTERONOMY_3 = {
@@ -144,7 +164,8 @@
       "Grace and intercession: a stiff-necked people survives because God is faithful and because Moses prays for them."
     ],
     reflect: "Where are you most tempted to say \"my own strength did this\" — and what would it look like this week to bless God for it instead, and remember who gave it?",
-    prayer: "Lord, you chose your people out of love, not merit. When we are tempted to say our own strength did this, teach us to bless you and remember who gave every gift. Amen."
+    prayer: "Lord, you chose your people out of love, not merit. When we are tempted to say our own strength did this, teach us to bless you and remember who gave every gift. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2112–2114", note: "Idolatry" }, { ref: "CCC 56–64", note: "God’s covenants with His people" }], armory: [] }
   };
 
   var DEUTERONOMY_4 = {
@@ -170,7 +191,8 @@
       "Blessing and curse: obedience and turning away lead to very different ends, and the choice is set plainly before the people."
     ],
     reflect: "Where is God asking your love for him to become concrete this week — in obedience you have been putting off, or in care for someone who is a stranger, overlooked, or in need?",
-    prayer: "Lord, circumcise our hearts so that we love you with our whole heart and soul. Make our love concrete in obedience and in care for the stranger, the orphan, and the widow. Amen."
+    prayer: "Lord, circumcise our hearts so that we love you with our whole heart and soul. Make our love concrete in obedience and in care for the stranger, the orphan, and the widow. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2083–2094", note: "The first commandment: love God above all" }, { ref: "CCC 2443–2449", note: "Love of the poor" }], armory: [] }
   };
 
   var DEUTERONOMY_5 = {
@@ -196,7 +218,8 @@
       "Justice without favouritism: judges must not bend for reputation or gifts, because gifts blind the eyes of the wise."
     ],
     reflect: "Moses ties generosity to memory — you were slaves, and God set you free. Where is God asking you to open your hand to someone this week, rather than tightening it?",
-    prayer: "Lord, you set your people free and taught them to open their hands. Make our generosity a memory of your mercy, and let our feasts make room for everyone. Amen."
+    prayer: "Lord, you set your people free and taught them to open their hands. Make our generosity a memory of your mercy, and let our feasts make room for everyone. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2112–2114", note: "Idolatry" }, { ref: "CCC 2052–2082", note: "The Ten Commandments" }], armory: [{ slug: "cherry-picking-old-testament", title: "Cherry-picking the Old Testament" }] }
   };
 
 
@@ -223,7 +246,8 @@
       "Even war has limits. Do not fear, offer peace first, send the fainthearted home, and spare the fruit trees — because the Lord is in Israel's midst."
     ],
     reflect: "When you need guidance, do you turn first to God's word and prayer — or to whatever promises a quicker answer?",
-    prayer: "Lord, no one stands above your word. Keep us listening to your true Prophet, and away from every quicker, darker answer. Amen."
+    prayer: "Lord, no one stands above your word. Keep us listening to your true Prophet, and away from every quicker, darker answer. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1536–1600", note: "Holy Orders and the priesthood" }, { ref: "CCC 2115–2117", note: "Divination and magic" }], armory: [{ slug: "muhammad-in-the-bible", title: "Is Muhammad in the Bible?" }, { slug: "catholic-military-just-war", title: "Catholics, the military, and just war" }] }
   };
 
   var DEUTERONOMY_7 = {
@@ -251,7 +275,8 @@
       "The cursed tree: the man hanged and buried the same day (21:23) points ahead to Christ, who took the curse upon himself for us (Gal 3:13)."
     ],
     reflect: "Moses keeps saying, \"Remember that you served in Egypt\" — where in your own life could remembering how God has rescued and provided for you change the way you treat someone weaker, poorer, or newer than you?",
-    prayer: "Lord, you walk in the midst of your camp, so our ordinary dealings must be holy. Teach us honest weights, prompt wages, and mercy for the weaker and the newer among us. Amen."
+    prayer: "Lord, you walk in the midst of your camp, so our ordinary dealings must be holy. Teach us honest weights, prompt wages, and mercy for the weaker and the newer among us. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2443–2449", note: "Love of the poor" }, { ref: "CCC 1601–1666", note: "Marriage" }], armory: [{ slug: "deuteronomy-22-marry-rapist", title: "Deuteronomy 22: marry your rapist?" }, { slug: "slavery-women", title: "Slavery and women in the Old Testament" }] }
   };
 
   var DEUTERONOMY_8 = {
@@ -276,7 +301,8 @@
       "Joyful service: the root failure named in chapter 28 is not serving God with gladness over his abundance."
     ],
     reflect: "The firstfruits offering began with remembering: \"we cried out... he heard us... he led us into this place.\" When you receive something good, do you stop to remember where it came from — and does your gratitude show in glad, joyful service, or has abundance quietly made you forgetful?",
-    prayer: "Lord, we cried out and you heard us and brought us into a good land. Teach us to bring our firstfruits with glad hearts and to serve you with joy over your abundance. Amen."
+    prayer: "Lord, we cried out and you heard us and brought us into a good land. Teach us to bring our firstfruits with glad hearts and to serve you with joy over your abundance. Amen.",
+    deeper: { catechism: [{ ref: "CCC 56–64", note: "God’s covenants with His people" }, { ref: "CCC 1730–1748", note: "Human freedom" }], armory: [{ slug: "god-punish-children-parents-sins", title: "Does God punish children for their parents’ sins?" }] }
   };
 
   var DEUTERONOMY_9 = {
@@ -302,7 +328,8 @@
       "Choose life: faith is a real choice, set before each generation, with real consequences for them and their children."
     ],
     reflect: "Moses sets life and death before the people and pleads, \"Choose life.\" Where in your own life is that choice in front of you right now — and what would choosing life look like there this week?",
-    prayer: "Lord, you set life and death before us and plead with us to choose life. Change our hearts from within, and keep your word near us, on our lips and in our living. Amen."
+    prayer: "Lord, you set life and death before us and plead with us to choose life. Change our hearts from within, and keep your word near us, on our lips and in our living. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1730–1748", note: "Human freedom" }, { ref: "CCC 2083–2094", note: "The first commandment: love God above all" }], armory: [] }
   };
 
   var DEUTERONOMY_10 = {
@@ -331,7 +358,8 @@
       "Blessing before parting: Moses' last act toward the tribes is not warning but blessing, ending with the everlasting arms underneath them."
     ],
     reflect: "When life is comfortable and full, what helps you remember God instead of slowly drifting from him?",
-    prayer: "Lord, you go before your people and never abandon them; underneath us are your everlasting arms. Keep us from drifting in comfort, and teach the next generation your song. Amen."
+    prayer: "Lord, you go before your people and never abandon them; underneath us are your everlasting arms. Keep us from drifting in comfort, and teach the next generation your song. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2570–2584", note: "Prayer in the Old Testament" }, { ref: "CCC 302–314", note: "God’s providence" }], armory: [] }
   };
 
   var DEUTERONOMY_11 = {
@@ -354,7 +382,8 @@
       "Mourning, then moving on: Israel grieves a full thirty days, and then the journey resumes. Honouring the dead and trusting God for what comes next belong together."
     ],
     reflect: "Where is God asking you to trust his promise even when, like Moses, you may only see its fulfilment from a distance — and who are you preparing to hand the work on to?",
-    prayer: "Lord, Moses saw the promise from a distance and handed the work to Joshua. Teach us to trust you when fulfilment is far off, and to prepare others to carry on. Amen."
+    prayer: "Lord, Moses saw the promise from a distance and handed the work to Joshua. Teach us to trust you when fulfilment is far off, and to prepare others to carry on. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2570–2584", note: "Prayer in the Old Testament" }, { ref: "CCC 1814–1816", note: "Faith" }], armory: [] }
   };
 
   var DEUTERONOMY_SECTIONS = { 1: DEUTERONOMY_1, 2: DEUTERONOMY_2, 3: DEUTERONOMY_3, 4: DEUTERONOMY_4, 5: DEUTERONOMY_5, 6: DEUTERONOMY_6, 7: DEUTERONOMY_7, 8: DEUTERONOMY_8, 9: DEUTERONOMY_9, 10: DEUTERONOMY_10, 11: DEUTERONOMY_11 };
@@ -423,6 +452,7 @@
       html += '</ul>';
       html += '<div class="reflect"><p class="rlab">Sit with this</p><p>' + esc(content.reflect) + '</p></div>';
       html += '<div class="pray"><p class="plab">Pray</p><p>' + esc(content.prayer) + '</p></div>';
+      html += deeperHTML(content);
     } else {
       html += '<div class="soon-box"><p class="big">This section is mapped — and next in line to be written.</p>' +
         '<p>“' + esc(s.title) + '” covers ' + esc(s.range) + '. Like every Bible Breakdown section, it will carry a plain-English summary, key verses from the CPDV, the section’s themes, one reflection question, and a short closing prayer.</p>' +

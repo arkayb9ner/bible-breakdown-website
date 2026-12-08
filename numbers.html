@@ -57,6 +57,24 @@
   "use strict";
 
   function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+
+  function deeperHTML(content){
+    var d = content && content.deeper;
+    if (!d || !d.catechism || !d.catechism.length) return "";
+    var h = '<div class="deeper"><p class="dlab">Go deeper</p><ul class="deeper-list">';
+    d.catechism.forEach(function(c){
+      h += '<li><a href="https://christianarmory.org/#catechism"><strong>' + esc(c.ref) + '</strong> — ' + esc(c.note) + '</a></li>';
+    });
+    h += '</ul>';
+    if (d.armory && d.armory.length){
+      h += '<p class="deeper-armory-label">On the Christian Armory:</p><ul class="deeper-list">';
+      d.armory.forEach(function(a){
+        h += '<li><a href="https://christianarmory.org/#answer-' + esc(a.slug) + '">' + esc(a.title) + '</a></li>';
+      });
+      h += '</ul>';
+    }
+    return h + '</div>';
+  }
 /* ---------- Numbers reader ---------- */
   var NUMBERS = [
     { n:1, title:"The Census", range:"Numbers 1–2", ready:true },
@@ -91,7 +109,8 @@
       "A slave people becomes an army, ready for the road ahead"
     ],
     reflect: "God placed the tabernacle at the center of the camp, with every tribe arranged around it. What sits at the center of your days — and what would change if God were there instead?",
-    prayer: "Lord, you know your people by name and place your presence at the center of the camp. Order our days around you, and count us among your own. Amen."
+    prayer: "Lord, you know your people by name and place your presence at the center of the camp. Order our days around you, and count us among your own. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1536–1600", note: "Holy Orders and the priesthood" }], armory: [] }
   };
 
   var NUMBERS_2 = {
@@ -112,7 +131,8 @@
       "Given as a gift — the Levites belong to God and are given to Aaron for the people’s sake"
     ],
     reflect: "The Levites were taken in place of the firstborn — one life given for another. Where in your life has someone carried a burden that was yours to carry?",
-    prayer: "Lord, thank you for those who carry holy burdens on behalf of others. Teach us to carry our share reverently, knowing no service given to you is small. Amen."
+    prayer: "Lord, thank you for those who carry holy burdens on behalf of others. Teach us to carry our share reverently, knowing no service given to you is small. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1536–1600", note: "Holy Orders and the priesthood" }], armory: [{ slug: "priesthood-of-all-believers", title: "The priesthood of all believers" }] }
   };
 
   var NUMBERS_3 = {
@@ -142,7 +162,8 @@
       "Blessing is God’s gift: the priests invoke His name over Israel, and He Himself blesses them with keeping, mercy, and peace."
     ],
     reflect: "The Nazirite gave God a season of life marked by small, visible sacrifices — is there one concrete thing you could freely give up for a set time to consecrate that time to God?",
-    prayer: "Lord, bless us and keep us; make your face shine on us and give us peace. Teach us to offer ourselves freely to you and to make right what we have wronged. Amen."
+    prayer: "Lord, bless us and keep us; make your face shine on us and give us peace. Teach us to offer ourselves freely to you and to make right what we have wronged. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1536–1600", note: "Holy Orders and the priesthood" }, { ref: "CCC 2629–2633", note: "Prayer of petition" }], armory: [] }
   };
 
   var NUMBERS_4 = {
@@ -165,7 +186,8 @@
       "Dedication ends in listening. After all the silver, gold, and animals, the chapter’s last word is not the totals but a voice. The altar is dedicated so that God can speak, and Moses can hear."
     ],
     reflect: "What is God asking you to carry on your own shoulders rather than hand off — and what would it look like to offer it to Him day by day, the way each tribe brought its gift on its own day?",
-    prayer: "Lord, every tribe brought the same gift and every name was remembered. Teach us to bring our offering day by day, and to carry holy things close, on our own shoulders. Amen."
+    prayer: "Lord, every tribe brought the same gift and every name was remembered. Teach us to bring our offering day by day, and to carry holy things close, on our own shoulders. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1536–1600", note: "Holy Orders and the priesthood" }], armory: [] }
   };
 
   var NUMBERS_5 = {
@@ -193,7 +215,8 @@
       "The Lord goes ahead of his people. The ark leads the march and the cloud covers the camp. Moses’ two short prayers — rise up, return — frame the whole journey: God fights for Israel, and God rests among Israel."
     ],
     reflect: "Where in your life right now is God asking you either to wait when you would rather move, or to move when you would rather stay — and what would trusting his pace look like this week?",
-    prayer: "Lord, you make room for those who were kept away, and your cloud sets the pace of the journey. Teach us to wait when you wait and to move when you move. Amen."
+    prayer: "Lord, you make room for those who were kept away, and your cloud sets the pace of the journey. Teach us to wait when you wait and to move when you move. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1333–1344", note: "Passover and the Eucharist" }, { ref: "CCC 302–314", note: "God’s providence" }], armory: [] }
   };
 
   var NUMBERS_6 = {
@@ -221,7 +244,8 @@
       "Sin, penance, and a people who wait. Miriam is forgiven and healed, but she still spends seven days outside the camp, and Israel does not move on without her. Restoration is real, and so are consequences; the whole community bears the delay together rather than leaving her behind."
     ],
     reflect: "Where are you remembering Egypt’s menu and forgetting the manna — what daily gift from God have you started calling “nothing but”?",
-    prayer: "Lord, forgive us for calling your daily gifts ‘nothing but’ and remembering Egypt’s menu. Share your Spirit with us, share our burdens, and make us grateful. Amen."
+    prayer: "Lord, forgive us for calling your daily gifts ‘nothing but’ and remembering Egypt’s menu. Share your Spirit with us, share our burdens, and make us grateful. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1846–1851", note: "Sin" }, { ref: "CCC 2835–2837", note: "“Give us this day our daily bread”" }], armory: [] }
   };
 
   var NUMBERS_7 = {
@@ -248,7 +272,8 @@
       "Presumption is not faith: climbing the mountain after refusing to enter is disobedience dressed as courage. Trusting God includes trusting his timing."
     ],
     reflect: "Where in your life are you seeing giants instead of God’s promise — and what would it look like to trust him there this week?",
-    prayer: "Lord, ten spies saw giants and two saw your promise. Give us the eyes of Caleb and Joshua, and forgive our unbelief while we trust your timing. Amen."
+    prayer: "Lord, ten spies saw giants and two saw your promise. Give us the eyes of Caleb and Joshua, and forgive our unbelief while we trust your timing. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1814–1816", note: "Faith" }, { ref: "CCC 1730–1748", note: "Human freedom" }], armory: [] }
   };
 
   var NUMBERS_8 = {
@@ -274,7 +299,8 @@
       "Intercession: Moses pleads for the rebels, and Aaron stands between the dead and the living for the people who accused him — a picture Christians have long seen as pointing to Christ the mediator."
     ],
     reflect: "Korah dressed ambition in the language of fairness. Where in your own life might you be calling something \"standing up for what's right\" when, underneath, it is really envy of a place God has given to someone else?",
-    prayer: "Lord, keep us from dressing envy up as righteousness. Teach us to receive our calling as your gift, and to stand in prayer for others as Aaron stood between the living and the dead. Amen."
+    prayer: "Lord, keep us from dressing envy up as righteousness. Teach us to receive our calling as your gift, and to stand in prayer for others as Aaron stood between the living and the dead. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1536–1600", note: "Holy Orders and the priesthood" }, { ref: "CCC 1846–1851", note: "Sin" }], armory: [{ slug: "priesthood-of-all-believers", title: "The priesthood of all believers" }] }
   };
 
   var NUMBERS_9 = {
@@ -301,7 +327,8 @@
       "A generation is passing. Miriam and Aaron die, Eleazar receives the vestments, and Moses learns he will not enter the land. God’s promise moves forward even as its first servants are gathered to their fathers."
     ],
     reflect: "God told Aaron, “I am your portion” — where is he asking you to trust him as your portion, and to obey him in the way he asked, not merely to get the result you want?",
-    prayer: "Lord, you yourself are our portion and our inheritance. Teach us to obey you in the manner you ask, not only for the result we want, and cleanse us from all defilement. Amen."
+    prayer: "Lord, you yourself are our portion and our inheritance. Teach us to obey you in the manner you ask, not only for the result we want, and cleanse us from all defilement. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1536–1600", note: "Holy Orders and the priesthood" }, { ref: "CCC 1846–1851", note: "Sin" }], armory: [] }
   };
 
   var NUMBERS_10 = {
@@ -327,7 +354,8 @@
       "The star. Balaam’s last oracle looks past Moab to a ruler still to come. The Church has long read the star out of Jacob as pointing to Christ, whose coming was announced by a star to other seekers from the east (Matthew 2)."
     ],
     reflect: "Balak kept moving Balaam to a new hilltop, hoping God would see things differently. Where in your life are you tempted to change the scenery — new arguments, new settings, new company — rather than accept a word from God you have already heard clearly?",
-    prayer: "Lord, when we are bitten and afraid, teach us to look up to the sign you lift before us and live. What you have blessed cannot be cursed; keep us trusting your word. Amen."
+    prayer: "Lord, when we are bitten and afraid, teach us to look up to the sign you lift before us and live. What you have blessed cannot be cursed; keep us trusting your word. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2129–2132", note: "Sacred images" }, { ref: "CCC 2115–2117", note: "Divination and magic" }], armory: [{ slug: "statues-icons-relics", title: "Statues, icons, and relics: idolatry?" }, { slug: "ancient-gods-demons", title: "Ancient gods and demons" }] }
   };
 
   var NUMBERS_11 = {
@@ -354,7 +382,8 @@
       "Ordered days, kept words. Before a single acre is conquered, God gives the new generation a calendar: lambs morning and evening, Sabbaths, new moons, Passover, first-fruits, trumpets, the day of afflicting the soul, the long feast of the seventh month. Life in the land is to be measured by worship, not merely by harvests and battles — the daily offering never stops, feast or ordinary day. And alongside the calendar stands the law of vows: what is promised to God must be fulfilled. A people formed by daily sacrifice is a people whose word can be trusted."
     ],
     reflect: "Balaam could not curse Israel from the outside, yet Israel stumbled over an invitation from the neighbours. Where are you guarding carefully against outside pressure while tolerating a compromise closer to home — and what would it take to bring that case, like the daughters of Zelophehad, honestly before God?",
-    prayer: "Lord, guard us from the quiet compromises that undo us from within. Raise up shepherds for your people, order our days by worship, and keep our word true. Amen."
+    prayer: "Lord, guard us from the quiet compromises that undo us from within. Raise up shepherds for your people, order our days by worship, and keep our word true. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2112–2114", note: "Idolatry" }, { ref: "CCC 1846–1851", note: "Sin" }], armory: [{ slug: "ancient-gods-demons", title: "Ancient gods and demons" }] }
   };
 
   var NUMBERS_12 = {
@@ -383,7 +412,8 @@
       "The inheritance preserved: from the daughters of Zelophehad to the tribal lots, the closing chapters guard what each family has been given, so it is not lost, sold off, or quietly transferred away."
     ],
     reflect: "Israel ends the book camped within sight of the promise, with the crossing still ahead — where in your own life are you being asked to prepare faithfully for something God has shown you but not yet given?",
-    prayer: "Lord, you turned a promise into borders on a map and taught your people justice with mercy. Prepare us faithfully for what you have shown us but not yet given. Amen."
+    prayer: "Lord, you turned a promise into borders on a map and taught your people justice with mercy. Prepare us faithfully for what you have shown us but not yet given. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2302–2317", note: "War and peace" }, { ref: "CCC 302–314", note: "God’s providence" }], armory: [{ slug: "old-testament-atrocities", title: "Old Testament atrocities" }] }
   };
 
   var NUMBERS_SECTIONS = { 1: NUMBERS_1, 2: NUMBERS_2, 3: NUMBERS_3, 4: NUMBERS_4, 5: NUMBERS_5, 6: NUMBERS_6, 7: NUMBERS_7, 8: NUMBERS_8, 9: NUMBERS_9, 10: NUMBERS_10, 11: NUMBERS_11, 12: NUMBERS_12 };
@@ -452,6 +482,7 @@
       html += '</ul>';
       html += '<div class="reflect"><p class="rlab">Sit with this</p><p>' + esc(content.reflect) + '</p></div>';
       html += '<div class="pray"><p class="plab">Pray</p><p>' + esc(content.prayer) + '</p></div>';
+      html += deeperHTML(content);
     } else {
       html += '<div class="soon-box"><p class="big">This section is mapped — and next in line to be written.</p>' +
         '<p>“' + esc(s.title) + '” covers ' + esc(s.range) + '. Like every Bible Breakdown section, it will carry a plain-English summary, key verses from the CPDV, the section’s themes, one reflection question, and a short closing prayer.</p>' +

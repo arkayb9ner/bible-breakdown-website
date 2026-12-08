@@ -57,6 +57,24 @@
   "use strict";
 
   function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+
+  function deeperHTML(content){
+    var d = content && content.deeper;
+    if (!d || !d.catechism || !d.catechism.length) return "";
+    var h = '<div class="deeper"><p class="dlab">Go deeper</p><ul class="deeper-list">';
+    d.catechism.forEach(function(c){
+      h += '<li><a href="https://christianarmory.org/#catechism"><strong>' + esc(c.ref) + '</strong> — ' + esc(c.note) + '</a></li>';
+    });
+    h += '</ul>';
+    if (d.armory && d.armory.length){
+      h += '<p class="deeper-armory-label">On the Christian Armory:</p><ul class="deeper-list">';
+      d.armory.forEach(function(a){
+        h += '<li><a href="https://christianarmory.org/#answer-' + esc(a.slug) + '">' + esc(a.title) + '</a></li>';
+      });
+      h += '</ul>';
+    }
+    return h + '</div>';
+  }
 /* ---------- Judges reader ---------- */
   var JUDGES = [
     { n:1, title:"After Joshua", range:"Judges 1–3", ready:true },
@@ -92,7 +110,8 @@
       "The remaining nations as a test: what Israel would not drive out becomes the measure of whether they will keep the way of the Lord."
     ],
     reflect: "Where in your own life has a small compromise — something left standing that you knew should go — slowly become the thing that tests you?",
-    prayer: "Lord, keep us from the small compromises that slowly become our test. When we forget what you have done, hear our cry and raise up rescue again. Amen."
+    prayer: "Lord, keep us from the small compromises that slowly become our test. When we forget what you have done, hear our cry and raise up rescue again. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2112–2114", note: "Idolatry" }, { ref: "CCC 1846–1851", note: "Sin" }], armory: [{ slug: "ancient-gods-demons", title: "Ancient gods and demons" }] }
   };
 
   var JUDGES_2 = {
@@ -118,7 +137,8 @@
       "Rest after rescue: forty years of peace follow, the quiet gift at the end of the cycle — for now."
     ],
     reflect: "Barak needed Deborah beside him before he would obey. Who has God placed beside you to give you courage — and whose side might you need to stand at so they can take their next step of obedience?",
-    prayer: "Lord, you raise up unexpected deliverers and fight for your people. Give us courage to go anyway, together, and to sing your praise when you give rest. Amen."
+    prayer: "Lord, you raise up unexpected deliverers and fight for your people. Give us courage to go anyway, together, and to sing your praise when you give rest. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1808", note: "Fortitude" }, { ref: "CCC 1814–1816", note: "Faith" }], armory: [] }
   };
 
   var JUDGES_3 = {
@@ -148,7 +168,8 @@
       "Forgetting: forty years of rest end with Israel not remembering the Lord who rescued them. The cycle of Judges turns on memory — rescue forgotten becomes idolatry resumed."
     ],
     reflect: "Gideon was sent with three hundred men so that no one could mistake whose victory it was — where in your life might God be shrinking your resources, not to abandon you, but so that you stop trusting your own power and learn that He is with you?",
-    prayer: "Lord, you chose the least man of the weakest family and cut the army down so the victory would be yours. Meet our fear with patience, and tear down the idols in our own yards first. Amen."
+    prayer: "Lord, you chose the least man of the weakest family and cut the army down so the victory would be yours. Meet our fear with patience, and tear down the idols in our own yards first. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2112–2114", note: "Idolatry" }, { ref: "CCC 1808", note: "Fortitude" }], armory: [{ slug: "ancient-gods-demons", title: "Ancient gods and demons" }] }
   };
 
   var JUDGES_4 = {
@@ -176,7 +197,8 @@
       "Israel against Israel: the Shibboleth slaughter shows the cycle at its lowest — the tribes now do to each other what their enemies used to do."
     ],
     reflect: "Jephthah tried to bargain with God for a victory God was already giving — where might you be tempted to make hasty promises to God instead of simply trusting him and obeying?",
-    prayer: "Lord, keep us from ambition that devours and from rash vows that bargain with you. When we truly turn and throw out our idols, let your mercy meet us. Amen."
+    prayer: "Lord, keep us from ambition that devours and from rash vows that bargain with you. When we truly turn and throw out our idols, let your mercy meet us. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1846–1851", note: "Sin" }, { ref: "CCC 2302–2317", note: "War and peace" }], armory: [{ slug: "slavery-women", title: "Slavery and women in the Old Testament" }] }
   };
 
   var JUDGES_5 = {
@@ -201,7 +223,8 @@
       "Strength in weakness: blind, bound, and mocked, Samson accomplishes in his death what his pride never could in life — a pattern the New Testament will take up in Christ, who conquers by laying down his life."
     ],
     reflect: "Samson only turned to God in prayer when he had lost everything. What would it look like to seek God with your strength, not only in your weakness?",
-    prayer: "Lord, teach us to seek you with our strength and not only in our weakness. Guard the gifts you have given us, and hear us when we finally turn to you in humility. Amen."
+    prayer: "Lord, teach us to seek you with our strength and not only in our weakness. Guard the gifts you have given us, and hear us when we finally turn to you in humility. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1808", note: "Fortitude" }, { ref: "CCC 1846–1851", note: "Sin" }], armory: [{ slug: "ancient-gods-demons", title: "Ancient gods and demons" }] }
   };
 
   var JUDGES_6 = {
@@ -224,7 +247,8 @@
       "Violence against the peaceful: Laish is attacked not because it threatened Israel, but because it was wealthy, secure, and defenceless. A tribe seeking its inheritance by plunder shows how far Israel has drifted from the justice of the Law."
     ],
     reflect: "Where are you tempted to arrange your faith to suit yourself — keeping the forms of worship while quietly doing what seems right to you — instead of letting God set the terms?",
-    prayer: "Lord, keep us from arranging our faith to suit ourselves. Teach us to worship you as you command, not as seems right in our own eyes. Amen."
+    prayer: "Lord, keep us from arranging our faith to suit ourselves. Teach us to worship you as you command, not as seems right in our own eyes. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2112–2114", note: "Idolatry" }, { ref: "CCC 2129–2132", note: "Sacred images" }], armory: [{ slug: "ancient-gods-demons", title: "Ancient gods and demons" }] }
   };
 
   var JUDGES_7 = {
@@ -248,7 +272,8 @@
       "\"No king in Israel\": The closing line is the book's verdict. A people where each person does what seems right in his own eyes ends here — in horror, war, and grief. Judges leaves us longing for a righteous king who can set things right, a longing the rest of Scripture takes up."
     ],
     reflect: "When I am rightly angered by evil, how can I make sure my response seeks justice without becoming a new source of harm?",
-    prayer: "Lord, when we are rightly angered by evil, keep our justice from curdling into vengeance. We long for the righteous King who will set all things right. Amen."
+    prayer: "Lord, when we are rightly angered by evil, keep our justice from curdling into vengeance. We long for the righteous King who will set all things right. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1846–1851", note: "Sin" }, { ref: "CCC 2302–2317", note: "War and peace" }], armory: [{ slug: "old-testament-atrocities", title: "Old Testament atrocities" }, { slug: "slavery-women", title: "Slavery and women in the Old Testament" }] }
   };
 
   var JUDGES_SECTIONS = { 1: JUDGES_1, 2: JUDGES_2, 3: JUDGES_3, 4: JUDGES_4, 5: JUDGES_5, 6: JUDGES_6, 7: JUDGES_7 };
@@ -317,6 +342,7 @@
       html += '</ul>';
       html += '<div class="reflect"><p class="rlab">Sit with this</p><p>' + esc(content.reflect) + '</p></div>';
       html += '<div class="pray"><p class="plab">Pray</p><p>' + esc(content.prayer) + '</p></div>';
+      html += deeperHTML(content);
     } else {
       html += '<div class="soon-box"><p class="big">This section is mapped — and next in line to be written.</p>' +
         '<p>“' + esc(s.title) + '” covers ' + esc(s.range) + '. Like every Bible Breakdown section, it will carry a plain-English summary, key verses from the CPDV, the section’s themes, one reflection question, and a short closing prayer.</p>' +

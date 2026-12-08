@@ -57,6 +57,24 @@
   "use strict";
 
   function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+
+  function deeperHTML(content){
+    var d = content && content.deeper;
+    if (!d || !d.catechism || !d.catechism.length) return "";
+    var h = '<div class="deeper"><p class="dlab">Go deeper</p><ul class="deeper-list">';
+    d.catechism.forEach(function(c){
+      h += '<li><a href="https://christianarmory.org/#catechism"><strong>' + esc(c.ref) + '</strong> — ' + esc(c.note) + '</a></li>';
+    });
+    h += '</ul>';
+    if (d.armory && d.armory.length){
+      h += '<p class="deeper-armory-label">On the Christian Armory:</p><ul class="deeper-list">';
+      d.armory.forEach(function(a){
+        h += '<li><a href="https://christianarmory.org/#answer-' + esc(a.slug) + '">' + esc(a.title) + '</a></li>';
+      });
+      h += '</ul>';
+    }
+    return h + '</div>';
+  }
 /* ---------- Joshua reader ---------- */
   var JOSHUA = [
     { n:1, title:"Crossing the Jordan", range:"Joshua 1–4", ready:true },
@@ -91,7 +109,8 @@
       "Remembering on purpose: the twelve stones turn a miracle into a story fathers must tell their children, so gratitude outlives the generation that saw it."
     ],
     reflect: "What are the \"stones\" in your own life — the moments you could point to and say, \"God brought me through that\" — and who needs to hear that story from you?",
-    prayer: "Lord, you were with Joshua as you were with Moses, and the waters stood back before your ark. Give us courage rooted in your word, and help us tell our children what you have done. Amen."
+    prayer: "Lord, you were with Joshua as you were with Moses, and the waters stood back before your ark. Give us courage rooted in your word, and help us tell our children what you have done. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1814–1816", note: "Faith" }, { ref: "CCC 1808", note: "Fortitude" }], armory: [] }
   };
 
   var JOSHUA_2 = {
@@ -117,7 +136,8 @@
       "Judgment and mercy together: Jericho is devoted entirely to the Lord and nothing may be kept as plunder, yet Rahab, an outsider who trusted Israel's God and sheltered his messengers, is saved with her whole household and brought into Israel."
     ],
     reflect: "Israel had to walk around Jericho in silence for six days before anything happened. Where might God be asking you to keep obeying quietly, before you can see any wall move?",
-    prayer: "Lord, the battle is yours and the ground is holy. Teach us to obey quietly, circling in silence, until the walls you promise to fell come down. Amen."
+    prayer: "Lord, the battle is yours and the ground is holy. Teach us to obey quietly, circling in silence, until the walls you promise to fell come down. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1814–1816", note: "Faith" }, { ref: "CCC 2302–2317", note: "War and peace" }], armory: [{ slug: "miracles-unscientific", title: "Miracles are unscientific" }, { slug: "old-testament-atrocities", title: "Old Testament atrocities" }] }
   };
 
   var JOSHUA_3 = {
@@ -140,7 +160,8 @@
       "Victory ends in worship and the law: the conquest pauses for an altar, sacrifices, and the public reading of Moses' law to everyone, including women, children, and newcomers. The land is received under God's word, not merely taken by the sword."
     ],
     reflect: "Achan's fall moved in steps — seeing, coveting, taking, hiding. Where in that chain is it easiest for you to stop, and what would confessing early, instead of burying it, look like in your own life?",
-    prayer: "Lord, search out what we have buried in our tents. Give us grace to confess early — seeing, coveting, taking, hiding — and restore us to stand before you. Amen."
+    prayer: "Lord, search out what we have buried in our tents. Give us grace to confess early — seeing, coveting, taking, hiding — and restore us to stand before you. Amen.",
+    deeper: { catechism: [{ ref: "CCC 1846–1851", note: "Sin" }, { ref: "CCC 2302–2317", note: "War and peace" }], armory: [] }
   };
 
   var JOSHUA_4 = {
@@ -166,7 +187,8 @@
       "Rest after a long obedience: the land is not won in a day; after years of fighting, \"the land rested from battles\" (11:23) — a first taste of the rest God promises his people."
     ],
     reflect: "Where in your life are you deciding by appearances, like Israel with the Gibeonites' bread and wineskins, instead of consulting the Lord first — and what promise have you made that you need to keep even though it has become costly?",
-    prayer: "Lord, teach us to ask you before we decide by appearances. Keep us faithful to our oaths, and fight for us as you fought for Israel. Amen."
+    prayer: "Lord, teach us to ask you before we decide by appearances. Keep us faithful to our oaths, and fight for us as you fought for Israel. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2302–2317", note: "War and peace" }, { ref: "CCC 2570–2584", note: "Prayer in the Old Testament" }], armory: [{ slug: "miracles-unscientific", title: "Miracles are unscientific" }, { slug: "old-testament-atrocities", title: "Old Testament atrocities" }] }
   };
 
   var JOSHUA_5 = {
@@ -191,7 +213,8 @@
       "A promise not yet finished: the land is divided, yet Jebusites remain in Jerusalem and Canaanites live on among the tribes. The gift is real, but Israel must still take hold of it; idleness, Joshua warns, is its own danger."
     ],
     reflect: "Joshua asks the seven tribes how long they will wait to possess what God has already given them — is there a good gift in your own life that you have been given but have not yet taken hold of?",
-    prayer: "Lord, every tribe received its share from your hand, and Caleb was not forgotten in his old age. Teach us to take hold of the gifts you have already given. Amen."
+    prayer: "Lord, every tribe received its share from your hand, and Caleb was not forgotten in his old age. Teach us to take hold of the gifts you have already given. Amen.",
+    deeper: { catechism: [{ ref: "CCC 302–314", note: "God’s providence" }, { ref: "CCC 1808", note: "Fortitude" }], armory: [] }
   };
 
   var JOSHUA_6 = {
@@ -218,7 +241,8 @@
       "A witness for the children: the eastern tribes build not to divide worship, but so their descendants will always know they belong to the Lord."
     ],
     reflect: "When have you been ready to assume the worst about someone, and what might change if you asked and listened first, as Israel did at the Jordan?",
-    prayer: "Lord, not one of your promises has failed. Make us quick to ask and listen before we assume the worst, and give refuge and mercy to the outsider among us. Amen."
+    prayer: "Lord, not one of your promises has failed. Make us quick to ask and listen before we assume the worst, and give refuge and mercy to the outsider among us. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2083–2094", note: "The first commandment: love God above all" }, { ref: "CCC 2443–2449", note: "Love of the poor" }], armory: [] }
   };
 
   var JOSHUA_7 = {
@@ -242,7 +266,8 @@
       "Passing the faith on: Israel served the Lord while the generation that remembered lived. Faith must be handed on, or it fades."
     ],
     reflect: "Joshua could say, \"as for me and my house, we will serve the Lord.\" What would choosing the Lord look like in your own house this week — one concrete habit, prayer, or act of putting away a rival \"god\" that you can actually do?",
-    prayer: "Lord, as for us and our house, we will serve you. Help us put away every rival god and cling to you with our whole heart. Amen."
+    prayer: "Lord, as for us and our house, we will serve you. Help us put away every rival god and cling to you with our whole heart. Amen.",
+    deeper: { catechism: [{ ref: "CCC 2083–2094", note: "The first commandment: love God above all" }, { ref: "CCC 1730–1748", note: "Human freedom" }], armory: [] }
   };
 
   var JOSHUA_SECTIONS = { 1: JOSHUA_1, 2: JOSHUA_2, 3: JOSHUA_3, 4: JOSHUA_4, 5: JOSHUA_5, 6: JOSHUA_6, 7: JOSHUA_7 };
@@ -311,6 +336,7 @@
       html += '</ul>';
       html += '<div class="reflect"><p class="rlab">Sit with this</p><p>' + esc(content.reflect) + '</p></div>';
       html += '<div class="pray"><p class="plab">Pray</p><p>' + esc(content.prayer) + '</p></div>';
+      html += deeperHTML(content);
     } else {
       html += '<div class="soon-box"><p class="big">This section is mapped — and next in line to be written.</p>' +
         '<p>“' + esc(s.title) + '” covers ' + esc(s.range) + '. Like every Bible Breakdown section, it will carry a plain-English summary, key verses from the CPDV, the section’s themes, one reflection question, and a short closing prayer.</p>' +
